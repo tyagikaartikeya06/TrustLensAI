@@ -1,0 +1,151 @@
+{
+    "dataset_size": 60,
+    "training_size": 42,
+    "testing_size": 18,
+    "test_size_ratio": 0.3,
+    "random_state": 42,
+    "dataset_note": "Synthetic development dataset; not suitable for real-world performance claims.",
+    "results": {
+        "Logistic Regression": {
+            "accuracy": 0.9444,
+            "macro_precision": 0.95,
+            "macro_recall": 0.9444,
+            "macro_f1": 0.9443,
+            "confusion_matrix_labels": [
+                "scam",
+                "legitimate"
+            ],
+            "confusion_matrix": [
+                [
+                    9,
+                    0
+                ],
+                [
+                    1,
+                    8
+                ]
+            ],
+            "classification_report": {
+                "scam": {
+                    "precision": 0.9,
+                    "recall": 1.0,
+                    "f1-score": 0.9473684210526315,
+                    "support": 9.0
+                },
+                "legitimate": {
+                    "precision": 1.0,
+                    "recall": 0.8888888888888888,
+                    "f1-score": 0.9411764705882353,
+                    "support": 9.0
+                },
+                "accuracy": 0.9444444444444444,
+                "macro avg": {
+                    "precision": 0.95,
+                    "recall": 0.9444444444444444,
+                    "f1-score": 0.9442724458204335,
+                    "support": 18.0
+                },
+                "weighted avg": {
+                    "precision": 0.9500000000000001,
+                    "recall": 0.9444444444444444,
+                    "f1-score": 0.9442724458204333,
+                    "support": 18.0
+                }
+            }
+        },
+        "Multinomial Naive Bayes": {
+            "accuracy": 0.8889,
+            "macro_precision": 0.9091,
+            "macro_recall": 0.8889,
+            "macro_f1": 0.8875,
+            "confusion_matrix_labels": [
+                "scam",
+                "legitimate"
+            ],
+            "confusion_matrix": [
+                [
+                    9,
+                    0
+                ],
+                [
+                    2,
+                    7
+                ]
+            ],
+            "classification_report": {
+                "scam": {
+                    "precision": 0.8181818181818182,
+                    "recall": 1.0,
+                    "f1-score": 0.9,
+                    "support": 9.0
+                },
+                "legitimate": {
+                    "precision": 1.0,
+                    "recall": 0.7777777777777778,
+                    "f1-score": 0.875,
+                    "support": 9.0
+                },
+                "accuracy": 0.8888888888888888,
+                "macro avg": {
+                    "precision": 0.9090909090909092,
+                    "recall": 0.8888888888888888,
+                    "f1-score": 0.8875,
+                    "support": 18.0
+                },
+                "weighted avg": {
+                    "precision": 0.9090909090909091,
+                    "recall": 0.8888888888888888,
+                    "f1-score": 0.8875,
+                    "support": 18.0
+                }
+            }
+        },
+        "Linear SVM": {
+            "accuracy": 0.9444,
+            "macro_precision": 0.95,
+            "macro_recall": 0.9444,
+            "macro_f1": 0.9443,
+            "confusion_matrix_labels": [
+                "scam",
+                "legitimate"
+            ],
+            "confusion_matrix": [
+                [
+                    9,
+                    0
+                ],
+                [
+                    1,
+                    8
+                ]
+            ],
+            "classification_report": {
+                "scam": {
+                    "precision": 0.9,
+                    "recall": 1.0,
+                    "f1-score": 0.9473684210526315,
+                    "support": 9.0
+                },
+                "legitimate": {
+                    "precision": 1.0,
+                    "recall": 0.8888888888888888,
+                    "f1-score": 0.9411764705882353,
+                    "support": 9.0
+                },
+                "accuracy": 0.9444444444444444,
+                "macro avg": {
+                    "precision": 0.95,
+                    "recall": 0.9444444444444444,
+                    "f1-score": 0.9442724458204335,
+                    "support": 18.0
+                },
+                "weighted avg": {
+                    "precision": 0.9500000000000001,
+                    "recall": 0.9444444444444444,
+                    "f1-score": 0.9442724458204333,
+                    "support": 18.0
+                }
+            }
+        }
+    }
+}

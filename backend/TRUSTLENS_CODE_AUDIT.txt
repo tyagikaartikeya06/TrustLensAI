@@ -1,0 +1,7 @@
+﻿TRUSTLENS AI - COMPLETE CODE AUDIT
+
+
+========== frontend STRUCTURE ==========
+
+
+========== backend STRUCTURE ==========

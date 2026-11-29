@@ -1,0 +1,37 @@
+﻿model,message,actual,predicted,error_type
+logistic_regression,"Sir, i am waiting for your call, once free please call me.",ham,spam,false_positive
+logistic_regression,I (Career Tel) have added u as a contact on INDYAROCKS.COM to send FREE SMS. To remove from phonebook - sms NO to  &lt;#&gt;,ham,spam,false_positive
+logistic_regression,I'm at home. Please call,ham,spam,false_positive
+logistic_regression,Sorry I missed your call let's talk when you have the time. I'm on 07090201529,spam,ham,false_negative
+logistic_regression,I'm at work. Please call,ham,spam,false_positive
+logistic_regression,Glad to see your reply.,ham,spam,false_positive
+logistic_regression,"LookAtMe!: Thanks for your purchase of a video clip from LookAtMe!, you've been charged 35p. Think you can do better? Why not send a video in a MMSto 32323.",spam,ham,false_negative
+logistic_regression,Sorry! U can not unsubscribe yet. THE MOB offer package has a min term of 54 weeks> pls resubmit request after expiry. Reply THEMOB HELP 4 more info,spam,ham,false_negative
+logistic_regression,Are you free now?can i call now?,ham,spam,false_positive
+logistic_regression,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs),spam,ham,false_negative
+logistic_regression,Have you laid your airtel line to rest?,ham,spam,false_positive
+logistic_regression,I liked your new house,ham,spam,false_positive
+logistic_regression,Your daily text from me – a favour this time,ham,spam,false_positive
+logistic_regression,Yes.. now only saw your message..,ham,spam,false_positive
+logistic_regression,Dont you have message offer,ham,spam,false_positive
+logistic_regression,I am waiting for your call sir.,ham,spam,false_positive
+logistic_regression,"Please protect yourself from e-threats. SIB never asks for sensitive information like Passwords,ATM/SMS PIN thru email. Never share your password with anybody.",ham,spam,false_positive
+logistic_regression,dating:i have had two of these. Only started after i sent a text to talk sport radio last week. Any connection do you think or coincidence?,spam,ham,false_negative
+logistic_regression,"Hi this is Amy, we will be sending you a free phone number in a couple of days, which will give you an access to all the adult parties...",spam,ham,false_negative
+logistic_regression,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800,spam,ham,false_negative
+linear_svm,I (Career Tel) have added u as a contact on INDYAROCKS.COM to send FREE SMS. To remove from phonebook - sms NO to  &lt;#&gt;,ham,spam,false_positive
+linear_svm,I'm at home. Please call,ham,spam,false_positive
+linear_svm,Sorry I missed your call let's talk when you have the time. I'm on 07090201529,spam,ham,false_negative
+linear_svm,I'm at work. Please call,ham,spam,false_positive
+linear_svm,"LookAtMe!: Thanks for your purchase of a video clip from LookAtMe!, you've been charged 35p. Think you can do better? Why not send a video in a MMSto 32323.",spam,ham,false_negative
+linear_svm,Sorry! U can not unsubscribe yet. THE MOB offer package has a min term of 54 weeks> pls resubmit request after expiry. Reply THEMOB HELP 4 more info,spam,ham,false_negative
+linear_svm,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs),spam,ham,false_negative
+linear_svm,Your daily text from me – a favour this time,ham,spam,false_positive
+linear_svm,Dont you have message offer,ham,spam,false_positive
+linear_svm,thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???,spam,ham,false_negative
+linear_svm,"Please protect yourself from e-threats. SIB never asks for sensitive information like Passwords,ATM/SMS PIN thru email. Never share your password with anybody.",ham,spam,false_positive
+linear_svm,Monthly password for wap. mobsi.com is 391784. Use your wap phone not PC.,spam,ham,false_negative
+linear_svm,dating:i have had two of these. Only started after i sent a text to talk sport radio last week. Any connection do you think or coincidence?,spam,ham,false_negative
+linear_svm,Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1,spam,ham,false_negative
+linear_svm,"Hi this is Amy, we will be sending you a free phone number in a couple of days, which will give you an access to all the adult parties...",spam,ham,false_negative
+linear_svm,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800,spam,ham,false_negative

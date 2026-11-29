@@ -1,0 +1,21 @@
+﻿message,label
+"URGENT! Share your OTP immediately.",scam
+"Congratulations you won a free prize. Pay processing fee.",scam
+"Your bank account will be blocked. Verify your password now.",scam
+"Send your OTP to claim your reward.",scam
+"Transfer money immediately to receive your lottery prize.",scam
+"Click this link to update your banking password.",scam
+"Your account requires urgent verification.",scam
+"You are a lucky winner. Claim your cash reward.",scam
+"Pay now to release your parcel.",scam
+"Your KYC has expired. Verify your account immediately.",scam
+"Hello, how are you doing today?",legitimate
+"Your class starts at ten tomorrow morning.",legitimate
+"Please call me when you reach home.",legitimate
+"Your electricity bill is available in your account.",legitimate
+"The meeting has been rescheduled to Monday.",legitimate
+"Thank you for attending the event.",legitimate
+"Your order has been delivered successfully.",legitimate
+"Please share the assignment with the class.",legitimate
+"Happy birthday! Have a wonderful day.",legitimate
+"The college will remain closed tomorrow.",legitimate

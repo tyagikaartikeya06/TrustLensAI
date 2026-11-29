@@ -1,0 +1,212 @@
+{
+    "dataset": "UCI SMS Spam Collection",
+    "dataset_size": 5160,
+    "training_size": 4128,
+    "testing_size": 1032,
+    "split_ratio": "80:20",
+    "random_state": 42,
+    "positive_class": "spam",
+    "dataset_note": "SMS spam benchmark. Spam does not necessarily mean confirmed financial fraud.",
+    "results": {
+        "Majority Baseline": {
+            "accuracy": 0.875968992248062,
+            "macro_precision": 0.437984496124031,
+            "macro_recall": 0.5,
+            "macro_f1": 0.4669421487603306,
+            "spam_precision": 0.0,
+            "spam_recall": 0.0,
+            "spam_f1": 0.0,
+            "confusion_matrix_labels": [
+                "spam",
+                "ham"
+            ],
+            "confusion_matrix": [
+                [
+                    0,
+                    128
+                ],
+                [
+                    0,
+                    904
+                ]
+            ],
+            "classification_report": {
+                "spam": {
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "f1-score": 0.0,
+                    "support": 128.0
+                },
+                "ham": {
+                    "precision": 0.875968992248062,
+                    "recall": 1.0,
+                    "f1-score": 0.9338842975206612,
+                    "support": 904.0
+                },
+                "accuracy": 0.875968992248062,
+                "macro avg": {
+                    "precision": 0.437984496124031,
+                    "recall": 0.5,
+                    "f1-score": 0.4669421487603306,
+                    "support": 1032.0
+                },
+                "weighted avg": {
+                    "precision": 0.7673216753800853,
+                    "recall": 0.875968992248062,
+                    "f1-score": 0.8180536869754629,
+                    "support": 1032.0
+                }
+            }
+        },
+        "Logistic Regression": {
+            "accuracy": 0.9806201550387597,
+            "macro_precision": 0.9475949872020744,
+            "macro_recall": 0.9654659845132743,
+            "macro_f1": 0.9562826715015547,
+            "spam_precision": 0.9029850746268657,
+            "spam_recall": 0.9453125,
+            "spam_f1": 0.9236641221374046,
+            "confusion_matrix_labels": [
+                "spam",
+                "ham"
+            ],
+            "confusion_matrix": [
+                [
+                    121,
+                    7
+                ],
+                [
+                    13,
+                    891
+                ]
+            ],
+            "classification_report": {
+                "spam": {
+                    "precision": 0.9029850746268657,
+                    "recall": 0.9453125,
+                    "f1-score": 0.9236641221374046,
+                    "support": 128.0
+                },
+                "ham": {
+                    "precision": 0.9922048997772829,
+                    "recall": 0.9856194690265486,
+                    "f1-score": 0.9889012208657048,
+                    "support": 904.0
+                },
+                "accuracy": 0.9806201550387597,
+                "macro avg": {
+                    "precision": 0.9475949872020744,
+                    "recall": 0.9654659845132743,
+                    "f1-score": 0.9562826715015547,
+                    "support": 1032.0
+                },
+                "weighted avg": {
+                    "precision": 0.9811388749524249,
+                    "recall": 0.9806201550387597,
+                    "f1-score": 0.980809797767621,
+                    "support": 1032.0
+                }
+            }
+        },
+        "Multinomial Naive Bayes": {
+            "accuracy": 0.9631782945736435,
+            "macro_precision": 0.9798301486199575,
+            "macro_recall": 0.8515625,
+            "macro_f1": 0.9025515123202164,
+            "spam_precision": 1.0,
+            "spam_recall": 0.703125,
+            "spam_f1": 0.8256880733944955,
+            "confusion_matrix_labels": [
+                "spam",
+                "ham"
+            ],
+            "confusion_matrix": [
+                [
+                    90,
+                    38
+                ],
+                [
+                    0,
+                    904
+                ]
+            ],
+            "classification_report": {
+                "spam": {
+                    "precision": 1.0,
+                    "recall": 0.703125,
+                    "f1-score": 0.8256880733944955,
+                    "support": 128.0
+                },
+                "ham": {
+                    "precision": 0.9596602972399151,
+                    "recall": 1.0,
+                    "f1-score": 0.9794149512459371,
+                    "support": 904.0
+                },
+                "accuracy": 0.9631782945736435,
+                "macro avg": {
+                    "precision": 0.9798301486199575,
+                    "recall": 0.8515625,
+                    "f1-score": 0.9025515123202164,
+                    "support": 1032.0
+                },
+                "weighted avg": {
+                    "precision": 0.964663671225662,
+                    "recall": 0.9631782945736435,
+                    "f1-score": 0.9603480516674637,
+                    "support": 1032.0
+                }
+            }
+        },
+        "Linear SVM": {
+            "accuracy": 0.9844961240310077,
+            "macro_precision": 0.9702998436833878,
+            "macro_recall": 0.9576189159292036,
+            "macro_f1": 0.9638389572164406,
+            "spam_precision": 0.9516129032258065,
+            "spam_recall": 0.921875,
+            "spam_f1": 0.9365079365079365,
+            "confusion_matrix_labels": [
+                "spam",
+                "ham"
+            ],
+            "confusion_matrix": [
+                [
+                    118,
+                    10
+                ],
+                [
+                    6,
+                    898
+                ]
+            ],
+            "classification_report": {
+                "spam": {
+                    "precision": 0.9516129032258065,
+                    "recall": 0.921875,
+                    "f1-score": 0.9365079365079365,
+                    "support": 128.0
+                },
+                "ham": {
+                    "precision": 0.9889867841409692,
+                    "recall": 0.9933628318584071,
+                    "f1-score": 0.9911699779249448,
+                    "support": 904.0
+                },
+                "accuracy": 0.9844961240310077,
+                "macro avg": {
+                    "precision": 0.9702998436833878,
+                    "recall": 0.9576189159292036,
+                    "f1-score": 0.9638389572164406,
+                    "support": 1032.0
+                },
+                "weighted avg": {
+                    "precision": 0.9843512640274606,
+                    "recall": 0.9844961240310077,
+                    "f1-score": 0.984390189842215,
+                    "support": 1032.0
+                }
+            }
+        }
+    }
+}

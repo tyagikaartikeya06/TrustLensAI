@@ -1,0 +1,37 @@
+# TRUSTLENS AI — URL Phishing Detection Experiment Log
+
+## Experiment: Random Forest Feature Ablation
+
+**Dataset:** PhiUSIIL-derived URL dataset, independently extracted TrustLens AI features  
+**Records:** 235,370  
+**Unique hostnames:** 220,077  
+**Model:** Random Forest, 200 estimators  
+**Random state:** 42  
+**Evaluation:** Hostname-grouped 80:20 split  
+**Hostname overlap:** 0
+
+### Results
+
+| Metric | Full model | Without HTTPS | HTTPS only |
+|---|---:|---:|---:|
+| Accuracy | 0.9949 | 0.9876 | 0.7856 |
+| Precision | 0.9965 | 0.9915 | 1.0000 |
+| Recall | 0.9918 | 0.9798 | 0.5028 |
+| F1-score | 0.9941 | 0.9856 | 0.6691 |
+| ROC-AUC | 0.9977 | 0.9972 | 0.7514 |
+| PR-AUC | 0.9981 | 0.9974 | 0.7172 |
+
+### Findings
+
+- The full model achieved the strongest overall results.
+- Removing HTTPS reduced phishing recall by 1.20 percentage points.
+- The remaining URL features retained strong predictive performance.
+- HTTPS alone was insufficient for reliable phishing detection.
+
+### Limitations
+
+- Evaluation uses a single hostname-grouped split.
+- Independent external-dataset validation has not yet been performed.
+- Results do not establish real-world deployment performance.
+
+**Status:** Preliminary experimental results; further validation required.

@@ -78,24 +78,21 @@ outputs and must not be treated as causal evidence.
 SHAP calculations and plots generated.
 Detailed interpretation pending review.
 
-## Visual Interpretation of SHAP Explanations
+## SHAP Additivity Verification
 
-### Global Explanation
+The SHAP additivity property was verified by comparing the reconstructed phishing probability with the actual probability produced by the Random Forest model.
 
-The SHAP beeswarm visualization identified IsHTTPS, NoOfOtherSpecialCharsInURL, URLLength and NoOfDegitsInURL among the most influential features.
+**Verification results:**
 
-High IsHTTPS values generally contributed negatively to the phishing-class output, whereas HTTP URLs frequently contributed positively. Higher special-character counts and URL lengths often increased the phishing-class output.
+- Maximum absolute difference: 1.1102230246251565e-14
+- Mean absolute difference: 2.2570413420186507e-15
+- Numerical tolerance: 1e-5
+- Verification status: PASSED
 
-### Individual Phishing Example
+The reconstructed output closely matched the model's actual phishing probability across all 500 sampled records.
 
-The selected phishing example received a positive contribution of approximately 0.41 from NoOfOtherSpecialCharsInURL and 0.08 from URLLength. IsHTTPS contributed approximately -0.10, reducing the phishing-class output. The final model output was approximately 1.0.
+This confirms the numerical consistency of the generated SHAP explanations for the evaluated sample.
 
-### Individual Legitimate Example
+## Experiment Conclusion
 
-For the selected legitimate example, IsHTTPS contributed approximately -0.19 and NoOfOtherSpecialCharsInURL approximately -0.12. These contributions reduced the phishing-class output to approximately 0.005.
-
-### Conclusion
-
-The individual explanations demonstrate that TRUSTLENS AI combines multiple URL characteristics rather than relying exclusively on HTTPS status. SHAP provides local explanations of the trained model's predictions and improves the interpretability of the URL detection module.
-
-These examples are illustrative and do not establish causal relationships or guarantee equivalent behaviour on other URLs.
+SHAP explainability calculations, global feature analysis, individual waterfall visualizations and additivity verification were completed successfully.

@@ -8,46 +8,79 @@ FRAUD_PATTERNS: Dict[str, Dict[str, Any]] = {
         "category": "fraud",
         "severity": "critical",
         "regex": [
-            r"\b(?:share|send|provide|enter|submit|forward)\s+(?:your\s+)?otp\b",
-            r"\botp\s+(?:is\s+)?(?:required|mandatory|needed)\b",
-            r"\bdo\s+not\s+share\s+otp\b",  # Context check below handles negations if needed
-            r"\b(?:one[-\s]?time\s+password|verification\s+code)\b",
-            r"\botp\b"
-        ],
+    r"\b(?:share|send|provide|enter|submit|forward)\s+(?:your\s+)?(?:otp|one[-\s]?time\s+password|verification\s+code)\b",
+    r"\b(?:otp|one[-\s]?time\s+password|verification\s+code)\s+(?:is\s+)?(?:required|mandatory|needed)\b"
+],
         "keywords": ["otp", "one-time password", "verification code", "share otp"],
         "reason": "Attempt to harvest or solicit a One-Time Password (OTP) or verification code."
     },
 
-    "banking_impersonation": {
-        "category": "fraud",
-        "severity": "high",
-        "regex": [
-            r"\b(?:bank\s+account|debit\s+card|credit\s+card)\s+(?:is\s+)?(?:blocked|suspended|frozen|deactivated)\b",
-            r"\b(?:update|complete|verify)\s+(?:your\s+)?(?:kyc|pan|aadhaar)\b",
-            r"\bkyc\s+(?:is\s+)?(?:pending|expired|suspended)\b",
-            r"\belectricity\s+(?:power\s+)?(?:bill|supply)\s+(?:will\s+be\s+)?(?:disconnected|cut\s+off)\b",
-            r"\bincome\s+tax\s+refund\b",
-            r"\brbi\s+alert\b",
-            r"\bsbi|hdfc|icici|axis\s+(?:alert|notice|customer)\b"
-        ],
-        "keywords": ["kyc update", "account blocked", "pan update", "electricity disconnected", "tax refund"],
-        "reason": "Impersonation of a financial institution, utility, or government authority."
-    },
+   "banking_impersonation": {
+    "category": "fraud",
+    "severity": "high",
+    "regex": [
+        # Bank or card suspension threats
+        r"\b(?:bank\s+account|atm\s+card|debit\s+card|credit\s+card)\s+(?:(?:is|will\s+be|has\s+been)\s+)?(?:blocked|suspended|frozen|deactivated)\b",
 
-    "payment_request": {
-        "category": "fraud",
-        "severity": "high",
-        "regex": [
-            r"\bpay\s+now\b",
-            r"\bprocessing\s+fee\b",
-            r"\btransfer\s+(?:money|funds|amount)\b",
-            r"\bpayment\s+required\b",
-            r"\benter\s+(?:your\s+)?(?:upi|atm)\s+pin\b",
-            r"\brefundable\s+deposit\b"
-        ],
-        "keywords": ["pay now", "processing fee", "transfer money", "upi pin"],
-        "reason": "Demand for immediate payment, advance processing fee, or entry of UPI PIN."
-    },
+        # KYC and identity verification
+        r"\b(?:update|complete|verify)\s+(?:your\s+)?(?:kyc|pan|aadhaar)\b",
+        r"\bkyc\s+(?:is\s+)?(?:pending|expired|suspended)\b",
+
+        # Requests for confidential credentials
+        r"\b(?:verify|confirm|update|share|send|provide|enter)\s+(?:your\s+)?(?:banking\s+)?password\b",
+        r"\b(?:share|send|provide|submit)\s+(?:your\s+)?bank\s+details\b",
+        r"\b(?:verify|confirm|share|send|provide|enter)\s+(?:your\s+)?(?:atm|upi|debit\s+card)\s+pin\b",
+
+        # Utility and government impersonation
+        r"\belectricity\s+(?:power\s+)?(?:bill|supply)\s+(?:will\s+be\s+)?(?:disconnected|cut\s+off)\b",
+        r"\bincome\s+tax\s+refund\b",
+        r"\brbi\s+alert\b",
+
+        # Bank-name matching (corrected grouping)
+        r"\b(?:sbi|hdfc|icici|axis)\s+(?:alert|notice|customer)\b"
+    ],
+    "keywords": [
+        "kyc update",
+        "account blocked",
+        "password verification",
+        "bank details",
+        "atm pin",
+        "pan update",
+        "electricity disconnected",
+        "tax refund"
+    ],
+    "reason": "Possible impersonation of a financial institution, utility, or government authority, or an attempt to obtain confidential banking credentials."
+},
+
+   "payment_request": {
+    "category": "fraud",
+    "severity": "high",
+    "regex": [
+        r"\bpay\s+now\b",
+        r"\bprocessing\s+fee\b",
+        r"\btransfer\s+(?:money|funds|amount)\b",
+        r"\bpayment\s+required\b",
+        r"\benter\s+(?:your\s+)?(?:upi|atm)\s+pin\b",
+        r"\brefundable\s+deposit\b",
+
+        # Additional payment-demand patterns
+        r"\bpay\s+(?:a|the|your|small)\s+(?:release|delivery|registration|processing)?\s*fee\b",
+        r"\b(?:release|delivery|handling|registration)\s+fee\b",
+        r"\bpay\s+(?:the\s+)?(?:release|delivery|handling)\s+charge\b",
+        r"\btransfer\s+(?:money|funds|amount)\s+to\s+(?:unlock|release|receive)\b" ,
+        r"\bpay(?:ing)?\s+(?:(?:a|the|your)\s+)?(?:(?:small|release|delivery|handling|registration|processing)\s+){0,2}fee\b"
+    ],
+    "keywords": [
+        "pay now",
+        "processing fee",
+        "transfer money",
+        "upi pin",
+        "release fee",
+        "delivery fee",
+        "registration fee"
+    ],
+    "reason": "Possible demand for advance payment, release or processing fees, money transfers, or entry of a UPI/ATM PIN."
+},
 
     "prize_scam": {
         "category": "fraud",
@@ -79,18 +112,31 @@ FRAUD_PATTERNS: Dict[str, Dict[str, Any]] = {
         "reason": "High-pressure urgency designed to bypass critical thinking and force rushed actions."
     },
 
-    "malicious_action": {
-        "category": "fraud",
-        "severity": "high",
-        "regex": [
-            r"\b(?:download|install)\s+(?:the\s+)?(?:app|apk|file)\b",
-            r"\bclick\s+(?:here|the\s+link|link\s+below)\b",
-            r"\bcall\s+(?:toll[-\s]?free|helpline|support)\s+(?:number\s+)?(?:\+?\d[\d\s-]{8,})\b",
-            r"\bopen\s+(?:the\s+)?link\s+to\s+verify\b"
-        ],
-        "keywords": ["download apk", "click link", "install app", "call helpline"],
-        "reason": "Coercion to download third-party software/APKs or visit an unverified link."
-    }
+   "malicious_action": {
+    "category": "fraud",
+    "severity": "high",
+    "regex": [
+        # Downloading or installing suspicious files/apps
+        r"\b(?:download|install)\s+(?:the\s+)?(?:app|apk|file)\b",
+
+        # Suspicious link instructions
+        r"\bclick\s+(?:(?:on|the)\s+)?(?:(?:this|the)\s+)?(?:suspicious\s+)?(?:here|link|link\s+below)\b",
+        r"\bopen\s+(?:the\s+)?link\s+to\s+verify\b",
+        r"\b(?:visit|open)\s+(?:this\s+)?(?:link|url)\s+to\s+(?:verify|update|claim|receive)\b",
+
+        # Fake support contact instructions
+        r"\bcall\s+(?:toll[-\s]?free|helpline|support)\s+(?:number\s+)?(?:\+?\d[\d\s-]{8,})\b"
+    ],
+    "keywords": [
+        "download apk",
+        "click this link",
+        "click link",
+        "install app",
+        "open link",
+        "call helpline"
+    ],
+    "reason": "Possible coercion to download third-party software, contact unverified support, or visit a suspicious link."
+},
 }
 
 

@@ -1,0 +1,51 @@
+﻿challenge_record_id,review_id,nus_row_id,source_dataset,source_record_id,message_text,language,collection_method,collection_time,manual_label,review_reason,challenge_label,privacy_review
+1,1,45389,NUS_SMS_Corpus_2015,35272,"I mean I understand why you are tired,that's why I told you to take agood rest. I am not forcing you to follow me to nuh..",en,SMS Upload,2011/11,legitimate,Ordinary personal conversation,legitimate,manual_screened_text_redaction
+2,2,54747,NUS_SMS_Corpus_2015,44630,"Apparently. I knocked and grew frantically said ""uh uh one minute!""So I just shouted that we wanted to know he was alive and me and Sarahleft",en,SMS Upload,2014/9,legitimate,Conversational narrative,legitimate,manual_screened_text_redaction
+3,4,29660,NUS_SMS_Corpus_2015,19543,Okok! My bblg so sweet! I go shower first.. talk to u later. Hugs andflying kisses for u!,en,SMS Upload,2011/3,legitimate,Personal conversation,legitimate,manual_screened_text_redaction
+4,5,51534,NUS_SMS_Corpus_2015,41417,Still stuck at the office. Will be leaving soon. Please.start first.,en,SMS Upload,2012/3,legitimate,Ordinary workplace conversation,legitimate,manual_screened_text_redaction
+5,6,48733,NUS_SMS_Corpus_2015,38616,"Hahaha hihi! Yeah ~ [NAME] talking alot! Got db intro course HAHA.but most likely on  <#>  Nov, emo!",en,SMS Upload,2011/12,legitimate,Informal personal conversation,legitimate,manual_screened_text_redaction
+6,8,46919,NUS_SMS_Corpus_2015,36802,"LOL WHY NO WATER SO SUAY, MY SWYPE READ THAT AS SISSY HAHA",en,SMS Upload,2011/12,legitimate,Casual conversation,legitimate,manual_screened_text_redaction
+7,10,28815,NUS_SMS_Corpus_2015,18698,"Ok dear, dun sleep too late:-)  I go disturb other people first.Hee.sayang ur tired body",en,SMS Upload,2011/3,legitimate,Personal conversation,legitimate,manual_screened_text_redaction
+8,11,51978,NUS_SMS_Corpus_2015,41861,hi [NAME] what ar u doing,en,Web-based Transcription,2012/7,legitimate,Personal greeting,legitimate,manual_screened_text_redaction
+9,12,53999,NUS_SMS_Corpus_2015,43882,DAMN THAT WAS HARDER THAN THE BOOK,en,SMS Upload,2014/9,legitimate,Casual reaction,legitimate,manual_screened_text_redaction
+10,14,3772,NUS_SMS_Corpus_2015,13891,yah lah nearest mah so touched har haha,en,unknown,2003/4,legitimate,Casual personal conversation,legitimate,manual_screened_text_redaction
+11,15,43977,NUS_SMS_Corpus_2015,33860,It will be good if my art can scare u,en,SMS Upload,2011/11,legitimate,Personal conversation,legitimate,manual_screened_text_redaction
+12,16,40701,NUS_SMS_Corpus_2015,30584,Wow can bring to arp to do I guess. Dun worry man jus have fun these few days,en,SMS Upload,2011/11,legitimate,Personal conversation,legitimate,manual_screened_text_redaction
+13,17,27320,NUS_SMS_Corpus_2015,17203,My maison if I'm not wrong! Yar illuma works too haha,en,SMS Upload,2011/3,legitimate,Casual personal conversation,legitimate,manual_screened_text_redaction
+14,18,927,NUS_SMS_Corpus_2015,11046,ll try to keep sian-ness away..,en,unknown,2003/4,legitimate,Personal conversation,legitimate,manual_screened_text_redaction
+15,19,39049,NUS_SMS_Corpus_2015,28932,Serious? U not englek?,en,SMS Upload,2011/11,legitimate,Casual question,legitimate,manual_screened_text_redaction
+16,21,38834,NUS_SMS_Corpus_2015,28717,"Hi dear, any big problems today?  Hope everything is going almostaccording to plan. :-)",en,SMS Upload,2011/9,legitimate,Personal greeting,legitimate,manual_screened_text_redaction
+17,22,8183,NUS_SMS_Corpus_2015,18302,i think i may have tonsolitus aswell! damn i am layin in bed real bored. lots of luv me,en,unknown,2003/4,legitimate,Personal conversation,legitimate,manual_screened_text_redaction
+18,23,29132,NUS_SMS_Corpus_2015,19015,Ya.. I will be a little late also,en,SMS Upload,2011/3,legitimate,Ordinary scheduling conversation,legitimate,manual_screened_text_redaction
+19,24,28401,NUS_SMS_Corpus_2015,18284,Dunno leh I random suggest suddenly all super on! Haha since u alsonot.very interested in that movie and wq wanna watch also... but gvpopcorn not nice,en,SMS Upload,2011/3,legitimate,Casual conversation about plans,legitimate,manual_screened_text_redaction
+20,25,21968,NUS_SMS_Corpus_2015,11851,Ya I have them. I thought I've given you a copy of it already?,en,SMS Export,2011/3,legitimate,Personal conversation,legitimate,manual_screened_text_redaction
+21,26,1705,NUS_SMS_Corpus_2015,11824,"s on e mountain, haha, have to check map liao...",en,unknown,2003/4,legitimate,Casual conversation,legitimate,manual_screened_text_redaction
+22,28,38751,NUS_SMS_Corpus_2015,28634,"Ok, let us know what you think. Appreciate your time on a Sunday.  Iwent back again today, and feel more upset with the woodwork. Hope youcan make it right.",en,SMS Upload,2011/9,legitimate,Ordinary service-related complaint,legitimate,manual_screened_text_redaction
+23,30,23141,NUS_SMS_Corpus_2015,13024,Yeiyei on bus alr?,en,SMS Upload,2011/3,legitimate,Casual travel conversation,legitimate,manual_screened_text_redaction
+24,31,51263,NUS_SMS_Corpus_2015,41146,"Up to you (i think it's fine), or you can ask yyc to do some batch cropping since he has the original photos",en,SMS Export,2011/12,legitimate,Ordinary conversation about photos,legitimate,manual_screened_text_redaction
+25,32,10282,NUS_SMS_Corpus_2015,165,Hello i knw him wel..he vil msg n all..i am in touch with ma frndz in msg,en,SMS Export,2010/11,legitimate,Personal conversation,legitimate,manual_screened_text_redaction
+26,33,9675,NUS_SMS_Corpus_2015,19794,ll b at terminal 2...,en,unknown,2003/4,legitimate,Travel coordination,legitimate,manual_screened_text_redaction
+27,34,48485,NUS_SMS_Corpus_2015,38368,Guy songs that are fast with my little pony video._. *,en,SMS Upload,2011/12,legitimate,Casual entertainment conversation,legitimate,manual_screened_text_redaction
+28,35,54327,NUS_SMS_Corpus_2015,44210,God I'm so tired... but no naps!,en,SMS Upload,2014/9,legitimate,Personal statement,legitimate,manual_screened_text_redaction
+29,36,4091,NUS_SMS_Corpus_2015,14210,I am here liao see u,en,unknown,2003/4,legitimate,Meeting coordination,legitimate,manual_screened_text_redaction
+30,37,3285,NUS_SMS_Corpus_2015,13404,take legal biz next sem?,en,unknown,2003/4,legitimate,Academic conversation,legitimate,manual_screened_text_redaction
+31,38,28953,NUS_SMS_Corpus_2015,18836,Free fall means constant acceleration of  <DECIMAL>  right,en,SMS Upload,2011/3,legitimate,Educational question,legitimate,manual_screened_text_redaction
+32,39,31578,NUS_SMS_Corpus_2015,21461,Happpppy birthdayyyy!!!,en,SMS Upload,2011/3,legitimate,Birthday greeting,legitimate,manual_screened_text_redaction
+33,40,41118,NUS_SMS_Corpus_2015,31001,I bought sunflower!,en,SMS Upload,2011/11,legitimate,Personal conversation,legitimate,manual_screened_text_redaction
+34,42,8220,NUS_SMS_Corpus_2015,18339,Nope maybe lecturer will list out the topics tmr,en,unknown,2003/4,legitimate,Academic conversation,legitimate,manual_screened_text_redaction
+35,43,53631,NUS_SMS_Corpus_2015,43514,What do you mean non-rounding harmony?,en,SMS Upload,2014/9,legitimate,Conversational question,legitimate,manual_screened_text_redaction
+36,44,33098,NUS_SMS_Corpus_2015,22981,Hmm not too bad i guess. I had some volunteers to get the camp comm positions.,en,SMS Upload,2011/4,legitimate,Volunteer and camp discussion,legitimate,manual_screened_text_redaction
+37,45,14488,NUS_SMS_Corpus_2015,4371,No doubt its you,en,SMS Export,2011/1,legitimate,Ordinary personal conversation,legitimate,manual_screened_text_redaction
+38,48,54762,NUS_SMS_Corpus_2015,44645,Got the recordings! They sound pretty great! Let me know when you'vegot  some details =D,en,SMS Upload,2014/9,legitimate,Ordinary conversation about recordings,legitimate,manual_screened_text_redaction
+39,49,30852,NUS_SMS_Corpus_2015,20735,Dear wait in train k.  I leaving hsr,en,SMS Upload,2011/3,legitimate,Travel coordination,legitimate,manual_screened_text_redaction
+40,50,23463,NUS_SMS_Corpus_2015,13346,OK call me when you are up then,en,SMS Upload,2011/3,legitimate,Personal call coordination,legitimate,manual_screened_text_redaction
+41,51,35751,NUS_SMS_Corpus_2015,25634,Hmmm dont think you can make it. Because gotta meet tt on Monday morning.,en,SMS Upload,2011/4,legitimate,Personal scheduling conversation,legitimate,manual_screened_text_redaction
+42,52,40505,NUS_SMS_Corpus_2015,30388,Graded task on whole of chapter1?,en,SMS Upload,2011/11,legitimate,Academic conversation,legitimate,manual_screened_text_redaction
+43,55,53471,NUS_SMS_Corpus_2015,43354,She's so so so dumb.. Ugh,en,SMS Upload,2014/9,legitimate,Personal conversation,legitimate,manual_screened_text_redaction
+44,58,26713,NUS_SMS_Corpus_2015,16596,Wah lao eh u psst me on fb then u disappearr!!!!!!,en,SMS Upload,2011/3,legitimate,Casual social conversation,legitimate,manual_screened_text_redaction
+45,59,49080,NUS_SMS_Corpus_2015,38963,Where shall I wait! Hijack the shower:D,en,SMS Upload,2011/12,legitimate,Informal personal conversation,legitimate,manual_screened_text_redaction
+46,60,22322,NUS_SMS_Corpus_2015,12205,Darling I m on the way to clementi station. Call u When reach. Kiss u,en,SMS Upload,2011/3,legitimate,Travel coordination,legitimate,manual_screened_text_redaction
+47,61,51416,NUS_SMS_Corpus_2015,41299,Can you grab me some cigs bud.,en,Web-based Transcription,2012/2,legitimate,Personal request,legitimate,manual_screened_text_redaction
+48,62,917,NUS_SMS_Corpus_2015,11036,Wat is smth? My paper at 5 on mon. C how lah...,en,unknown,2003/4,legitimate,Academic scheduling conversation,legitimate,manual_screened_text_redaction
+49,63,5232,NUS_SMS_Corpus_2015,15351,t you search out the Dhamma books for the answer? Can I write you in email?,en,unknown,2003/4,legitimate,Personal discussion about books,legitimate,manual_screened_text_redaction
+50,64,2578,NUS_SMS_Corpus_2015,12697,Eating bread...,en,unknown,2003/4,legitimate,Ordinary daily-life conversation,legitimate,manual_screened_text_redaction

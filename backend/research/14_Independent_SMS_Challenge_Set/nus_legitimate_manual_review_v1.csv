@@ -1,0 +1,301 @@
+﻿review_id,nus_row_id,source_dataset,source_record_id,message_text,language,collection_method,collection_time,manual_label,review_reason
+1,45389,NUS_SMS_Corpus_2015,35272,"I mean I understand why you are tired,that's why I told you to take agood rest. I am not forcing you to follow me to nuh..",en,SMS Upload,2011/11,legitimate,Ordinary personal conversation
+2,54747,NUS_SMS_Corpus_2015,44630,"Apparently. I knocked and grew frantically said ""uh uh one minute!""So I just shouted that we wanted to know he was alive and me and Sarahleft",en,SMS Upload,2014/9,legitimate,Conversational narrative
+3,52268,NUS_SMS_Corpus_2015,42151,Wo Yaad Nhi KrteHm Bhula Nhi SkteWo Hasa Nhi SkteHm Rula Nhi SkteDosti Itni Khubsurat HaiHmari Wo Bta Nhi SkteAur Hm Jata Nhi Skte.,en,SMS Upload,2014/9,excluded,Non-English poetry
+4,29660,NUS_SMS_Corpus_2015,19543,Okok! My bblg so sweet! I go shower first.. talk to u later. Hugs andflying kisses for u!,en,SMS Upload,2011/3,legitimate,Personal conversation
+5,51534,NUS_SMS_Corpus_2015,41417,Still stuck at the office. Will be leaving soon. Please.start first.,en,SMS Upload,2012/3,legitimate,Ordinary workplace conversation
+6,48733,NUS_SMS_Corpus_2015,38616,"Hahaha hihi! Yeah ~ jeryl sim talking alot! Got db intro course HAHA.but most likely on  <#>  Nov, emo!",en,SMS Upload,2011/12,legitimate,Informal personal conversation
+7,17338,NUS_SMS_Corpus_2015,7221,raste main ho 1 khani ha,en,SMS Export,2011/2,excluded,Hindi transliteration
+8,46919,NUS_SMS_Corpus_2015,36802,"LOL WHY NO WATER SO SUAY, MY SWYPE READ THAT AS SISSY HAHA",en,SMS Upload,2011/12,legitimate,Casual conversation
+9,10575,NUS_SMS_Corpus_2015,458,"Magic no-* <#> * <#> #. Cal to this number. ""Airtel only"" its very interesting try it . . .",en,SMS Export,2010/11,spam_marketing,Promotional message
+10,28815,NUS_SMS_Corpus_2015,18698,"Ok dear, dun sleep too late:-)  I go disturb other people first.Hee.sayang ur tired body",en,SMS Upload,2011/3,legitimate,Personal conversation
+11,51978,NUS_SMS_Corpus_2015,41861,hi manish what ar u doing,en,Web-based Transcription,2012/7,legitimate,Personal greeting
+12,53999,NUS_SMS_Corpus_2015,43882,DAMN THAT WAS HARDER THAN THE BOOK,en,SMS Upload,2014/9,legitimate,Casual reaction
+13,10626,NUS_SMS_Corpus_2015,509,Closing Balance in Savings A/C XXXXXX <#>  as on  <#>  Oct  <#>  is INR  <DECIMAL>  Cr (Clearing cheques subject to realisation).,en,SMS Export,2010/11,uncertain,Bank notification; sender unverified
+14,3772,NUS_SMS_Corpus_2015,13891,yah lah nearest mah so touched har haha,en,unknown,2003/4,legitimate,Casual personal conversation
+15,43977,NUS_SMS_Corpus_2015,33860,It will be good if my art can scare u,en,SMS Upload,2011/11,legitimate,Personal conversation
+16,40701,NUS_SMS_Corpus_2015,30584,Wow can bring to arp to do I guess. Dun worry man jus have fun these few days,en,SMS Upload,2011/11,legitimate,Personal conversation
+17,27320,NUS_SMS_Corpus_2015,17203,My maison if I'm not wrong! Yar illuma works too haha,en,SMS Upload,2011/3,legitimate,Casual personal conversation
+18,927,NUS_SMS_Corpus_2015,11046,ll try to keep sian-ness away..,en,unknown,2003/4,legitimate,Personal conversation
+19,39049,NUS_SMS_Corpus_2015,28932,Serious? U not englek?,en,SMS Upload,2011/11,legitimate,Casual question
+20,38407,NUS_SMS_Corpus_2015,28290,"I'm at a nus camp nw, will be back only on friday. Can u help me comment out my cron jobs and remove the mails frm the queue? Sry abt dat",en,Web-based Transcription,2011/3,uncertain,Technical request; context unverified
+21,38834,NUS_SMS_Corpus_2015,28717,"Hi dear, any big problems today?  Hope everything is going almostaccording to plan. :-)",en,SMS Upload,2011/9,legitimate,Personal greeting
+22,8183,NUS_SMS_Corpus_2015,18302,i think i may have tonsolitus aswell! damn i am layin in bed real bored. lots of luv me,en,unknown,2003/4,legitimate,Personal conversation
+23,29132,NUS_SMS_Corpus_2015,19015,Ya.. I will be a little late also,en,SMS Upload,2011/3,legitimate,Ordinary scheduling conversation
+24,28401,NUS_SMS_Corpus_2015,18284,Dunno leh I random suggest suddenly all super on! Haha since u alsonot.very interested in that movie and wq wanna watch also... but gvpopcorn not nice,en,SMS Upload,2011/3,legitimate,Casual conversation about plans
+25,21968,NUS_SMS_Corpus_2015,11851,Ya I have them. I thought I've given you a copy of it already?,en,SMS Export,2011/3,legitimate,Personal conversation
+26,1705,NUS_SMS_Corpus_2015,11824,"s on e mountain, haha, have to check map liao...",en,unknown,2003/4,legitimate,Casual conversation
+27,7933,NUS_SMS_Corpus_2015,18052,Hi anyone wan to intro,en,unknown,2003/4,uncertain,Message intent unclear
+28,38751,NUS_SMS_Corpus_2015,28634,"Ok, let us know what you think. Appreciate your time on a Sunday.  Iwent back again today, and feel more upset with the woodwork. Hope youcan make it right.",en,SMS Upload,2011/9,legitimate,Ordinary service-related complaint
+29,5265,NUS_SMS_Corpus_2015,15384,tapi ntar kutanyakan deh ke teman-teman poly. Kalau ada kabar ntar ku-sms lagi deh. Kamu sendiri lagi ngapain? Udah tamat Uni blon?,en,unknown,2003/4,excluded,Indonesian language; English-only scope
+30,23141,NUS_SMS_Corpus_2015,13024,Yeiyei on bus alr?,en,SMS Upload,2011/3,legitimate,Casual travel conversation
+31,51263,NUS_SMS_Corpus_2015,41146,"Up to you (i think it's fine), or you can ask yyc to do some batch cropping since he has the original photos",en,SMS Export,2011/12,legitimate,Ordinary conversation about photos
+32,10282,NUS_SMS_Corpus_2015,165,Hello i knw him wel..he vil msg n all..i am in touch with ma frndz in msg,en,SMS Export,2010/11,legitimate,Personal conversation
+33,9675,NUS_SMS_Corpus_2015,19794,ll b at terminal 2...,en,unknown,2003/4,legitimate,Travel coordination
+34,48485,NUS_SMS_Corpus_2015,38368,Guy songs that are fast with my little pony video._. *,en,SMS Upload,2011/12,legitimate,Casual entertainment conversation
+35,54327,NUS_SMS_Corpus_2015,44210,God I'm so tired... but no naps!,en,SMS Upload,2014/9,legitimate,Personal statement
+36,4091,NUS_SMS_Corpus_2015,14210,I am here liao see u,en,unknown,2003/4,legitimate,Meeting coordination
+37,3285,NUS_SMS_Corpus_2015,13404,take legal biz next sem?,en,unknown,2003/4,legitimate,Academic conversation
+38,28953,NUS_SMS_Corpus_2015,18836,Free fall means constant acceleration of  <DECIMAL>  right,en,SMS Upload,2011/3,legitimate,Educational question
+39,31578,NUS_SMS_Corpus_2015,21461,Happpppy birthdayyyy!!!,en,SMS Upload,2011/3,legitimate,Birthday greeting
+40,41118,NUS_SMS_Corpus_2015,31001,I bought sunflower!,en,SMS Upload,2011/11,legitimate,Personal conversation
+41,40893,NUS_SMS_Corpus_2015,30776,Sunny raun. Best combi,en,SMS Upload,2011/11,uncertain,Meaning unclear
+42,8220,NUS_SMS_Corpus_2015,18339,Nope maybe lecturer will list out the topics tmr,en,unknown,2003/4,legitimate,Academic conversation
+43,53631,NUS_SMS_Corpus_2015,43514,What do you mean non-rounding harmony?,en,SMS Upload,2014/9,legitimate,Conversational question
+44,33098,NUS_SMS_Corpus_2015,22981,Hmm not too bad i guess. I had some volunteers to get the camp comm positions.,en,SMS Upload,2011/4,legitimate,Volunteer and camp discussion
+45,14488,NUS_SMS_Corpus_2015,4371,No doubt its you,en,SMS Export,2011/1,legitimate,Ordinary personal conversation
+46,16520,NUS_SMS_Corpus_2015,6403,SMSCASTLE Quote 4 students- 2 days before the exam-We refer foreign author 1 day before exam-We refer local author On the day of exam-We r the authors.,en,SMS Export,2011/2,spam_marketing,Promotional-style branded message
+47,10027,NUS_SMS_Corpus_2015,20146,Yes can...U go atm machine can liao,en,unknown,2003/4,uncertain,ATM reference; context insufficient
+48,54762,NUS_SMS_Corpus_2015,44645,Got the recordings! They sound pretty great! Let me know when you'vegot  some details =D,en,SMS Upload,2014/9,legitimate,Ordinary conversation about recordings
+49,30852,NUS_SMS_Corpus_2015,20735,Dear wait in train k.  I leaving hsr,en,SMS Upload,2011/3,legitimate,Travel coordination
+50,23463,NUS_SMS_Corpus_2015,13346,OK call me when you are up then,en,SMS Upload,2011/3,legitimate,Personal call coordination
+51,35751,NUS_SMS_Corpus_2015,25634,Hmmm dont think you can make it. Because gotta meet tt on Monday morning.,en,SMS Upload,2011/4,legitimate,Personal scheduling conversation
+52,40505,NUS_SMS_Corpus_2015,30388,Graded task on whole of chapter1?,en,SMS Upload,2011/11,legitimate,Academic conversation
+53,36342,NUS_SMS_Corpus_2015,26225,Still got who ar?,en,SMS Upload,2011/4,uncertain,Meaning unclear
+54,11687,NUS_SMS_Corpus_2015,1570,Gudi kya h0ti he bru,en,SMS Export,2010/12,excluded,Non-English message
+55,53471,NUS_SMS_Corpus_2015,43354,She's so so so dumb.. Ugh,en,SMS Upload,2014/9,legitimate,Personal conversation
+56,37081,NUS_SMS_Corpus_2015,26964,<#>  this is babas friends number 4 any urgent mater. May God bles u.,en,SMS Export,2011/4,uncertain,Forwarded contact details; context unverified
+57,5728,NUS_SMS_Corpus_2015,15847,i tell you my you tell your la,en,unknown,2003/4,uncertain,Incomplete or unclear wording
+58,26713,NUS_SMS_Corpus_2015,16596,Wah lao eh u psst me on fb then u disappearr!!!!!!,en,SMS Upload,2011/3,legitimate,Casual social conversation
+59,49080,NUS_SMS_Corpus_2015,38963,Where shall I wait! Hijack the shower:D,en,SMS Upload,2011/12,legitimate,Informal personal conversation
+60,22322,NUS_SMS_Corpus_2015,12205,Darling I m on the way to clementi station. Call u When reach. Kiss u,en,SMS Upload,2011/3,legitimate,Travel coordination
+61,51416,NUS_SMS_Corpus_2015,41299,Can you grab me some cigs bud.,en,Web-based Transcription,2012/2,legitimate,Personal request
+62,917,NUS_SMS_Corpus_2015,11036,Wat is smth? My paper at 5 on mon. C how lah...,en,unknown,2003/4,legitimate,Academic scheduling conversation
+63,5232,NUS_SMS_Corpus_2015,15351,t you search out the Dhamma books for the answer? Can I write you in email?,en,unknown,2003/4,legitimate,Personal discussion about books
+64,2578,NUS_SMS_Corpus_2015,12697,Eating bread...,en,unknown,2003/4,legitimate,Ordinary daily-life conversation
+65,40127,NUS_SMS_Corpus_2015,30010,Erm weekends only sat free lo,en,SMS Upload,2011/11,legitimate,Personal scheduling conversation
+66,7056,NUS_SMS_Corpus_2015,17175,yup i am. you taking part too?,en,unknown,2003/4,legitimate,Casual conversation
+67,27172,NUS_SMS_Corpus_2015,17055,"Alright, good to hear that!",en,SMS Upload,2011/3,legitimate,Ordinary personal response
+68,35490,NUS_SMS_Corpus_2015,25373,Hahaha I see. So did he told you about the shoes and sleeping bag?,en,SMS Upload,2011/4,legitimate,Personal conversation
+69,33748,NUS_SMS_Corpus_2015,23631,Oh? Watch using laptop?,en,SMS Upload,2011/4,legitimate,Casual question
+70,8199,NUS_SMS_Corpus_2015,18318,At a store outside emporium,en,unknown,2003/4,legitimate,Location-related conversation
+71,40831,NUS_SMS_Corpus_2015,30714,U ponning hse meeting?,en,SMS Upload,2011/11,pending,
+72,17509,NUS_SMS_Corpus_2015,7392,derivation page number???,en,SMS Export,2011/2,pending,
+73,31298,NUS_SMS_Corpus_2015,21181,Yeap yeap.its like the cheapest dslr I can find la.hahaha.,en,SMS Upload,2011/3,pending,
+74,27446,NUS_SMS_Corpus_2015,17329,Hey Allen I end at 5 too. You wanna meet up first?,en,SMS Upload,2011/3,pending,
+75,32693,NUS_SMS_Corpus_2015,22576,Haha wah didnt know you extort so many koi from so many people.,en,SMS Upload,2011/4,pending,
+76,33642,NUS_SMS_Corpus_2015,23525,Yup walking towards class le.,en,SMS Upload,2011/4,pending,
+77,8005,NUS_SMS_Corpus_2015,18124,Haha.. nv cut den dun return u...haha.. ok lar.. i den cya there slightly before 1245 k? nites!,en,unknown,2003/4,pending,
+78,25720,NUS_SMS_Corpus_2015,15603,At the round table outside tech svcs at the com1.,en,SMS Upload,2011/3,pending,
+79,5667,NUS_SMS_Corpus_2015,15786,Hi gdate and mia,en,unknown,2003/4,pending,
+80,17362,NUS_SMS_Corpus_2015,7245,parhai ka scene ha?,en,SMS Export,2011/2,pending,
+81,3171,NUS_SMS_Corpus_2015,13290,r u working in amk or bkt pj today? i need to pass you the gift karen gave...,en,unknown,2003/4,pending,
+82,10094,NUS_SMS_Corpus_2015,20213,y dun u wanna go? tired ah? or lazy? i tot today last day to reply rite? still havent make up ur mind ah?,en,unknown,2003/4,pending,
+83,45567,NUS_SMS_Corpus_2015,35450,Last one from bt panjang is  <#>  I think! Oh good! Hello confused!Hahaha yeah I do ah but sometimes I leave out details like meeting youat ten haha :P,en,SMS Upload,2011/12,pending,
+84,20532,NUS_SMS_Corpus_2015,10415,So early? What did u do all day?,en,SMS Upload,2011/3,pending,
+85,2078,NUS_SMS_Corpus_2015,12197,Bbq now lor... Nvr help me c my wallet...,en,unknown,2003/4,pending,
+86,2411,NUS_SMS_Corpus_2015,12530,t get replies from me later.,en,unknown,2003/4,pending,
+87,47074,NUS_SMS_Corpus_2015,36957,LOL kinda XD and chances are cannot find the right one de! I'll sendyou the link through your email!,en,SMS Upload,2011/12,pending,
+88,46020,NUS_SMS_Corpus_2015,35903,LOOK HAHA IT'S GALLOPING.,en,SMS Upload,2011/12,pending,
+89,6488,NUS_SMS_Corpus_2015,16607,U wana postpone to nxt wk? Den weiyi can go oso... Cos tmr both of us lk quite lonely leh...,en,unknown,2003/4,pending,
+90,34356,NUS_SMS_Corpus_2015,24239,Hahaha then you shall be charged for ps-ing your 好朋友.,en,SMS Upload,2011/4,pending,
+91,10787,NUS_SMS_Corpus_2015,670,Tomoro we can talk for sure,en,SMS Export,2010/11,pending,
+92,11223,NUS_SMS_Corpus_2015,1106,Ok bhai koi bt nai raat tak de diyo..,en,SMS Export,2010/12,pending,
+93,35873,NUS_SMS_Corpus_2015,25756,Ya iphone show off lohhhhh,en,SMS Upload,2011/4,pending,
+94,35603,NUS_SMS_Corpus_2015,25486,Thanks! Im coming over soon.,en,SMS Upload,2011/4,pending,
+95,8415,NUS_SMS_Corpus_2015,18534,"ve got no lect tmr leh... But i may go to sch la, cos my sis is goin...",en,unknown,2003/4,pending,
+96,970,NUS_SMS_Corpus_2015,11089,Wat u doing? Having ur dinner?,en,unknown,2003/4,pending,
+97,2424,NUS_SMS_Corpus_2015,12543,Nope. Just clearing my emails...,en,unknown,2003/4,pending,
+98,40399,NUS_SMS_Corpus_2015,30282,Nah not true. Hahas guess I go there to see pro ba,en,SMS Upload,2011/11,pending,
+99,52087,NUS_SMS_Corpus_2015,41970,What did you wanna say about the references. i'm all ears now.,en,Web-based Transcription,2012/7,pending,
+100,11580,NUS_SMS_Corpus_2015,1463,Are bhai mvie  <DECIMAL>  bje he.. N ghar mt ja na.. Sidha mvie chalte he,en,SMS Export,2010/12,pending,
+101,28481,NUS_SMS_Corpus_2015,18364,Lol ya lo still say u strong lol... ok rephrase sob sob sob so fastsick of seeing me T.T...,en,SMS Upload,2011/3,pending,
+102,9787,NUS_SMS_Corpus_2015,19906,Can to intro yourself,en,unknown,2003/4,pending,
+103,23563,NUS_SMS_Corpus_2015,13446,Oh OK. No probs. Thanks :-),en,SMS Upload,2011/3,pending,
+104,24900,NUS_SMS_Corpus_2015,14783,Usually where u study at com1 ar?,en,SMS Upload,2011/3,pending,
+105,35302,NUS_SMS_Corpus_2015,25185,"Hey lynette, later 1hr before you reach sch, contact vincent at  <#>so he can open the door for you.",en,SMS Upload,2011/4,pending,
+106,39769,NUS_SMS_Corpus_2015,29652,Oh okay. Nvm I try makin kite then!,en,SMS Upload,2011/11,pending,
+107,29800,NUS_SMS_Corpus_2015,19683,Oops. Ok. I rush over now. Forward u all the updated version of pestand vrio so maybe can discuss the efas and Ida's first.,en,SMS Upload,2011/3,pending,
+108,35326,NUS_SMS_Corpus_2015,25209,"Hahaha oh well, your final year sem already right. Hahaha all the best!",en,SMS Upload,2011/4,pending,
+109,460,NUS_SMS_Corpus_2015,10579,m meeting Darren...,en,unknown,2003/4,pending,
+110,52066,NUS_SMS_Corpus_2015,41949,not be angry with friends,en,Web-based Transcription,2012/7,pending,
+111,55566,NUS_SMS_Corpus_2015,45449,"want 2 seats,,bye",en,Web-based Transcription,2015/2,pending,
+112,44441,NUS_SMS_Corpus_2015,34324,What to do for the nus vpn?,en,SMS Upload,2011/11,pending,
+113,1634,NUS_SMS_Corpus_2015,11753,I saw hello kitty cushion... Ard 20 bucks...U wan?,en,unknown,2003/4,pending,
+114,30148,NUS_SMS_Corpus_2015,20031,"i'll help u ask around, let u know about it if i can find.",en,SMS Upload,2011/3,pending,
+115,7805,NUS_SMS_Corpus_2015,17924,Juz buy one lar... Dunno gd a not... Next time we go then stay dat apt lor... U take down e tel or address... Mmg cheap a not?,en,unknown,2003/4,pending,
+116,47459,NUS_SMS_Corpus_2015,37342,"Haha I dun know! Forgot le, probably heard from my friends! They saidwe have more modules coz no more internship break!",en,SMS Upload,2011/12,pending,
+117,37881,NUS_SMS_Corpus_2015,27764,Hi Erin! Shevawn said you were driving some people to all state. Doyou think you'd have room for me? It's totally cool if you don't,en,SMS Upload,2011/4,pending,
+118,53463,NUS_SMS_Corpus_2015,43346,WHHHAAAAAAT! =D,en,SMS Upload,2014/9,pending,
+119,39511,NUS_SMS_Corpus_2015,29394,Lols I at hostel le!,en,SMS Upload,2011/11,pending,
+120,46626,NUS_SMS_Corpus_2015,36509,"Orh! Its okay lah, any earlier I go will also be about 6, so not muchdiff! Kk hospital!",en,SMS Upload,2011/12,pending,
+121,21400,NUS_SMS_Corpus_2015,11283,that's right buffet starts at  <DECIMAL> pm to abt  <#> pm,en,SMS Export,2011/3,pending,
+122,31950,NUS_SMS_Corpus_2015,21833,Where r u?...u reach lt already?,en,SMS Upload,2011/4,pending,
+123,13822,NUS_SMS_Corpus_2015,3705,Did u cl me?? U cn cl nw,en,SMS Export,2011/1,pending,
+124,32784,NUS_SMS_Corpus_2015,22667,Haha we are having mini lectures now. And yes together with my laptop lol.,en,SMS Upload,2011/4,pending,
+125,43609,NUS_SMS_Corpus_2015,33492,Waa go gym lo. Or swim at clementi,en,SMS Upload,2011/11,pending,
+126,3862,NUS_SMS_Corpus_2015,13981,i should b able to go down. who else going?,en,unknown,2003/4,pending,
+127,43569,NUS_SMS_Corpus_2015,33452,Ya true. Den nvm,en,SMS Upload,2011/11,pending,
+128,8228,NUS_SMS_Corpus_2015,18347,ve got drivin lesson... Cant make it...,en,unknown,2003/4,pending,
+129,16490,NUS_SMS_Corpus_2015,6373,Any way around  <#>  odd lakhs.no problem.,en,SMS Export,2011/2,pending,
+130,40836,NUS_SMS_Corpus_2015,30719,Sat and sun. Come! It's free,en,SMS Upload,2011/11,pending,
+131,45060,NUS_SMS_Corpus_2015,34943,Ohh okay. But you should tell her some time. You cant possibly live this way always. Yeah just tell me when you are free and I will head down to duke.,en,SMS Upload,2011/11,pending,
+132,32740,NUS_SMS_Corpus_2015,22623,Haha okay. I will go home after 3pm then mert you again :-D,en,SMS Upload,2011/4,pending,
+133,30388,NUS_SMS_Corpus_2015,20271,haven hee. wait u.nw talking to my mama,en,SMS Upload,2011/3,pending,
+134,5422,NUS_SMS_Corpus_2015,15541,s hp. I din rcv.,en,unknown,2003/4,pending,
+135,23229,NUS_SMS_Corpus_2015,13112,Hey let me know what time. I am free all day. Can come over..,en,SMS Upload,2011/3,pending,
+136,28082,NUS_SMS_Corpus_2015,17965,Woot wat rice lol... see lo then we need to go earlier to buy! Afterwe buy ba Wang on the way back I go buy? I din even do haha..,en,SMS Upload,2011/3,pending,
+137,31815,NUS_SMS_Corpus_2015,21698,Ar..so i guess u go home quite fast?...can call me when u r goinghome from sports hall?...then i go to ur hse from vivo?...can?...,en,SMS Upload,2011/4,pending,
+138,29297,NUS_SMS_Corpus_2015,19180,"Ok. Drink water already. Just nw come home got slp abit, so I slpabit later.  Nite nite aunty, rest early :-)",en,SMS Upload,2011/3,pending,
+139,8491,NUS_SMS_Corpus_2015,18610,i went yesterday leh... No money liao... Ü going?,en,unknown,2003/4,pending,
+140,27592,NUS_SMS_Corpus_2015,17475,You experience happiness when you discover a flame of curiosity andkindle it into a fire of enthusiasm.,en,SMS Upload,2011/3,pending,
+141,17857,NUS_SMS_Corpus_2015,7740,"It鈥檚 the thing that satisfies ur mind, body & soul! Do it on bed, on a sofa, in the car or anywhere! It鈥檚 called Prayer! God bless ur naughty mind. Gud Ni8..:-)",en,SMS Export,2011/2,pending,
+142,30841,NUS_SMS_Corpus_2015,20724,Love u dear! I'll open my eyes big big.  Really enjoyed myself today. Hee.,en,SMS Upload,2011/3,pending,
+143,23637,NUS_SMS_Corpus_2015,13520,Or I don't mind doing the whole thing too... if its hard to split,en,SMS Upload,2011/3,pending,
+144,44694,NUS_SMS_Corpus_2015,34577,Yeah still watching. Nothing else to do mah. Ohh then stay in hostel lorr,en,SMS Upload,2011/11,pending,
+145,11796,NUS_SMS_Corpus_2015,1679,"Your message was blank! Same to you, LOL!",en,SMS Export,2011/1,pending,
+146,50117,NUS_SMS_Corpus_2015,40000,Haiyo hope you get to go next time then! Hahaha omg i'm a pig I eat and sleep!,en,SMS Upload,2011/12,pending,
+147,33829,NUS_SMS_Corpus_2015,23712,Happy birthday dad.,en,SMS Upload,2011/4,pending,
+148,6772,NUS_SMS_Corpus_2015,16891,"Pubbin ah... Dun feel lk goin...Haha,wana rest...",en,unknown,2003/4,pending,
+149,22216,NUS_SMS_Corpus_2015,12099,Dear the thing not done yet  :-*,en,SMS Upload,2011/3,pending,
+150,17095,NUS_SMS_Corpus_2015,6978,U cm 2 ambince i vil c wat i cn do.,en,SMS Export,2011/2,pending,
+151,3964,NUS_SMS_Corpus_2015,14083,where u wanna meet me ? we meet in sch ok ?,en,unknown,2003/4,pending,
+152,10491,NUS_SMS_Corpus_2015,374,Wat u want me to do?,en,SMS Export,2010/11,pending,
+153,51369,NUS_SMS_Corpus_2015,41252,It is obviously a great chance for me that i am playing cricket in the national team.,en,Web-based Transcription,2012/2,pending,
+154,3355,NUS_SMS_Corpus_2015,13474,"m on the bus already, left the hse at 8:20.",en,unknown,2003/4,pending,
+155,29114,NUS_SMS_Corpus_2015,18997,Yeiyei!!!! Remember to eat ur lunch ok! Lub lub dum dum. Squeeze bumbum.  :-P,en,SMS Upload,2011/3,pending,
+156,52888,NUS_SMS_Corpus_2015,42771,"ha, that is the pepper corn, the special flavor for sichuan food.",en,SMS Upload,2014/9,pending,
+157,44044,NUS_SMS_Corpus_2015,33927,Which one Oo? Lols question 4 left blank,en,SMS Upload,2011/11,pending,
+158,49935,NUS_SMS_Corpus_2015,39818,Ohh okay>< haha okay! Watching huan zhu gege haha!,en,SMS Upload,2011/12,pending,
+159,4688,NUS_SMS_Corpus_2015,14807,"My dear, see if i can study in school... Because i m quite sleepy... I wanna wait for u ga",en,unknown,2003/4,pending,
+160,21183,NUS_SMS_Corpus_2015,11066,Aw its ok. Just ask for help. Your a guy so nobody expects u to know anything.,en,SMS Upload,2011/3,pending,
+161,37172,NUS_SMS_Corpus_2015,27055,"Obata saha paule semata labanna wu nawa wasara sathuta samaya sapiri, saubagyamat wasarak wewa..!",en,SMS Export,2011/4,pending,
+162,39523,NUS_SMS_Corpus_2015,29406,Mr lee I an not free on both day b4 1...,en,SMS Upload,2011/11,pending,
+163,44877,NUS_SMS_Corpus_2015,34760,When you wanna have dinner?,en,SMS Upload,2011/11,pending,
+164,29349,NUS_SMS_Corpus_2015,19232,"Good good.. ok la, not super busy.. think I Sunday then can come. Satgg temple with family then celebrating my friend's bday.",en,SMS Upload,2011/3,pending,
+165,13652,NUS_SMS_Corpus_2015,3535,Yup... Wot u r doin...?,en,SMS Export,2011/1,pending,
+166,22968,NUS_SMS_Corpus_2015,12851,I leave hse le. Muuucks,en,SMS Upload,2011/3,pending,
+167,19024,NUS_SMS_Corpus_2015,8907,A1  <#>  and  <#> . Cochin  <DECIMAL> .,en,SMS Export,2011/2,pending,
+168,46174,NUS_SMS_Corpus_2015,36057,hahaha nope! Maybe you could play with her sometime!,en,SMS Upload,2011/12,pending,
+169,36676,NUS_SMS_Corpus_2015,26559,First of all Happy New year n God bless you. Just to let you know dat ill b strtn vocal classes 4d new year strtn 2moro 2nd Jan  <#> . Tc n all d best once again,en,SMS Export,2011/4,pending,
+170,1618,NUS_SMS_Corpus_2015,11737,Hey... I booked liao... 2pm... So meet u at 145 at clarke quay station?,en,unknown,2003/4,pending,
+171,48578,NUS_SMS_Corpus_2015,38461,Hahaha my parents haven't come home!,en,SMS Upload,2011/12,pending,
+172,50916,NUS_SMS_Corpus_2015,40799,At king albert park,en,SMS Export,2011/12,pending,
+173,32723,NUS_SMS_Corpus_2015,22606,Hahaha ya lol at cine is it? Lol so you gonna replace your currentones eh. Tsk tsk.,en,SMS Upload,2011/4,pending,
+174,28132,NUS_SMS_Corpus_2015,18015,Okie walking over liao lol... bk de $1 tender grill offer no more lesob sob sob,en,SMS Upload,2011/3,pending,
+175,35433,NUS_SMS_Corpus_2015,25316,Lol oops did I disturb your sleep?,en,SMS Upload,2011/4,pending,
+176,7479,NUS_SMS_Corpus_2015,17598,-=¤.Nook.¤=-: Hi how ru im nong:-),en,unknown,2003/4,pending,
+177,8061,NUS_SMS_Corpus_2015,18180,Going to reach already,en,unknown,2003/4,pending,
+178,55215,NUS_SMS_Corpus_2015,45098,meet me at municipal busstand at usual time,en,Web-based Transcription,2014/11,pending,
+179,55101,NUS_SMS_Corpus_2015,44984,We need to do a fob analysis like our mcs one,en,SMS Upload,2014/9,pending,
+180,54897,NUS_SMS_Corpus_2015,44780,I'm with my friends haha,en,SMS Upload,2014/9,pending,
+181,53210,NUS_SMS_Corpus_2015,43093,So they haven't found it?,en,SMS Upload,2014/9,pending,
+182,36468,NUS_SMS_Corpus_2015,26351,Yeap already told him.,en,SMS Upload,2011/4,pending,
+183,50304,NUS_SMS_Corpus_2015,40187,"Haha we played against junior guys, then aft that play 5 on 5 then Ihad to play again -fainted-",en,SMS Upload,2011/12,pending,
+184,27551,NUS_SMS_Corpus_2015,17434,Hey! I realized that to compare their rhetorical strategies I stillhave to talk about logos!,en,SMS Upload,2011/3,pending,
+185,21279,NUS_SMS_Corpus_2015,11162,Boo but it be so fun!,en,SMS Upload,2011/3,pending,
+186,2297,NUS_SMS_Corpus_2015,12416,meet u at 7 at mrt station control,en,unknown,2003/4,pending,
+187,13632,NUS_SMS_Corpus_2015,3515,Ur wish z imp in dis matr. Tel frnkly,en,SMS Export,2011/1,pending,
+188,12492,NUS_SMS_Corpus_2015,2375,thamasha aano?catch u latwr..,en,SMS Export,2011/1,pending,
+189,51108,NUS_SMS_Corpus_2015,40991,"Uhh i was cleaning up my desk and my nose decided to run; you guys move on ahead and settle down first, I'll join the party when don't look half-undead",en,SMS Export,2011/12,pending,
+190,31437,NUS_SMS_Corpus_2015,21320,Lol wear specs siboooo.,en,SMS Upload,2011/3,pending,
+191,52390,NUS_SMS_Corpus_2015,42273,Aa ja intrvw k liye. It is okay. Ankit,en,SMS Upload,2014/9,pending,
+192,38405,NUS_SMS_Corpus_2015,28288,"Hey, prolly taking bus down =)",en,Web-based Transcription,2011/3,pending,
+193,30547,NUS_SMS_Corpus_2015,20430,"hey pple, sry dun tink can makr it in time for the meeting. u all goahead wif it first? then update me details later.",en,SMS Upload,2011/3,pending,
+194,5079,NUS_SMS_Corpus_2015,15198,"not get e other one, the u will b back where u r now. Is it worth the risk?",en,unknown,2003/4,pending,
+195,6344,NUS_SMS_Corpus_2015,16463,We v bored. Can go ur house?,en,unknown,2003/4,pending,
+196,2575,NUS_SMS_Corpus_2015,12694,Ok. Still busy... Le me know what time you will be at city hall.,en,unknown,2003/4,pending,
+197,24724,NUS_SMS_Corpus_2015,14607,U meeting laura later right? U all just think of a ppt like showingthe diagram with stickman n animation first. For e first part of thepresentation.,en,SMS Upload,2011/3,pending,
+198,16782,NUS_SMS_Corpus_2015,6665,O ni e ni ti o fi jo. Mama re na ma so grammar bi ..:-)..,en,SMS Export,2011/2,pending,
+199,7509,NUS_SMS_Corpus_2015,17628,Why cant u ans in a yes and no way ..,en,unknown,2003/4,pending,
+200,9012,NUS_SMS_Corpus_2015,19131,"Kay lor... No prob...Ur parents dun let u chiong one meh, thgt they allow... Anyway, when u free den tell me lor...",en,unknown,2003/4,pending,
+201,26995,NUS_SMS_Corpus_2015,16878,Hmm no but can transfer. Where do you stay?,en,SMS Upload,2011/3,pending,
+202,34627,NUS_SMS_Corpus_2015,24510,Haha in sch eh.,en,SMS Upload,2011/4,pending,
+203,66,NUS_SMS_Corpus_2015,10185,"m still sleepin, haha... Okie, u go home liao den confirm w me lor...",en,unknown,2003/4,pending,
+204,22944,NUS_SMS_Corpus_2015,12827,Reachin admiralty,en,SMS Upload,2011/3,pending,
+205,25447,NUS_SMS_Corpus_2015,15330,<DECIMAL> pm like that loh. My lecture won't take the full 2 hrs.,en,SMS Upload,2011/3,pending,
+206,8235,NUS_SMS_Corpus_2015,18354,"I now watching tv, leaving home ard 8. Call u when i leave k.",en,unknown,2003/4,pending,
+207,52993,NUS_SMS_Corpus_2015,42876,Haha I appreciate that more than I can say xP,en,SMS Upload,2014/9,pending,
+208,26802,NUS_SMS_Corpus_2015,16685,"I'm near ticket office, have u reached?",en,SMS Upload,2011/3,pending,
+209,12262,NUS_SMS_Corpus_2015,2145,Long kashmiq wala rah gya hai. Hannad ko kara ra tha papr. But aram se pas ho gya hn teri wja se,en,SMS Export,2011/1,pending,
+210,10844,NUS_SMS_Corpus_2015,727,"RC <#>  =  <#>  Loc+Nat SMS free per day for  <#>  days. Ur DOB tells lot of interesting facts about you.To know more about urself, SMS DOB <ur DOB>.Ex :  <#>  Dec.Rs3/SMS",en,SMS Export,2010/11,pending,
+211,54081,NUS_SMS_Corpus_2015,43964,Nola9wsmonster <#>,en,SMS Upload,2014/9,pending,
+212,43794,NUS_SMS_Corpus_2015,33677,Much better now,en,SMS Upload,2011/11,pending,
+213,54423,NUS_SMS_Corpus_2015,44306,"Btw, SLUgS eventually? When should we plan to plan?",en,SMS Upload,2014/9,pending,
+214,54119,NUS_SMS_Corpus_2015,44002,He's  <#>  hours into it now xP,en,SMS Upload,2014/9,pending,
+215,5475,NUS_SMS_Corpus_2015,15594,thanks a lot. i will rate you when i get home later.,en,unknown,2003/4,pending,
+216,55472,NUS_SMS_Corpus_2015,45355,Ripon I need loan of Tk 5000 and same will be returned after drawing salary.,en,Web-based Transcription,2014/12,pending,
+217,29087,NUS_SMS_Corpus_2015,18970,2 to 3 I got tutorial.. can either 3pm or before 2?,en,SMS Upload,2011/3,pending,
+218,12008,NUS_SMS_Corpus_2015,1891,Hahaha. .lol im a donkey,en,SMS Export,2011/1,pending,
+219,33899,NUS_SMS_Corpus_2015,23782,Oh? Haha what you need?,en,SMS Upload,2011/4,pending,
+220,27822,NUS_SMS_Corpus_2015,17705,Eh no sia no reply from them.. I tink we need to find another company le...,en,SMS Upload,2011/3,pending,
+221,52107,NUS_SMS_Corpus_2015,41990,Suffering from acute pain need medication :-(,en,Web-based Transcription,2012/8,pending,
+222,7655,NUS_SMS_Corpus_2015,17774,"t c a thing when i count to 3 u shall fall asleep 1,2,3,Zzz",en,unknown,2003/4,pending,
+223,45115,NUS_SMS_Corpus_2015,34998,"Yeah troublesome location. But so long as I am with you,it doesnt matter. I can accompany you dont worry. Anything you like. If you dont have the cash then it's fine k.",en,SMS Upload,2011/11,pending,
+224,22285,NUS_SMS_Corpus_2015,12168,Kiss me somemore too,en,SMS Upload,2011/3,pending,
+225,23947,NUS_SMS_Corpus_2015,13830,Nishanth da.. am at yih. Can take mouse?,en,SMS Upload,2011/3,pending,
+226,9623,NUS_SMS_Corpus_2015,19742,MORROW. C U THIS WK? WHO WAS THE MSG 4? - RANDOM!,en,unknown,2003/4,pending,
+227,47707,NUS_SMS_Corpus_2015,37590,Haha^^ what time are you supposed to wake up anyway??,en,SMS Upload,2011/12,pending,
+228,48245,NUS_SMS_Corpus_2015,38128,Yay:D I saw the smiley book with raghav ytd:D,en,SMS Upload,2011/12,pending,
+229,12199,NUS_SMS_Corpus_2015,2082,I dnt knw. . Monday ko jana hai confrm kr k btana,en,SMS Export,2011/1,pending,
+230,47092,NUS_SMS_Corpus_2015,36975,:P  <#>  mins past eryi! How are you today!,en,SMS Upload,2011/12,pending,
+231,44482,NUS_SMS_Corpus_2015,34365,"Not sure. Might not have,but you can ask LCS.",en,SMS Upload,2011/11,pending,
+232,47558,NUS_SMS_Corpus_2015,37441,Need to go my room pack stuff dude! I'll see when I'm done then Ijoin you all!,en,SMS Upload,2011/12,pending,
+233,33248,NUS_SMS_Corpus_2015,23131,Okay. She said can.,en,SMS Upload,2011/4,pending,
+234,48394,NUS_SMS_Corpus_2015,38277,What what what IT'S OUT ALR!?!?,en,SMS Upload,2011/12,pending,
+235,32987,NUS_SMS_Corpus_2015,22870,Nope no pre camp. But I can give overnights. Wont be a problem.,en,SMS Upload,2011/4,pending,
+236,7679,NUS_SMS_Corpus_2015,17798,Like that no choice lo..Hehe..Help me to greet ur sis happy bd..Sat go book my basic with me..Can ma..Hehe....,en,unknown,2003/4,pending,
+237,36189,NUS_SMS_Corpus_2015,26072,Hey u feel better?? If tmr u ok we study??,en,SMS Upload,2011/4,pending,
+238,35197,NUS_SMS_Corpus_2015,25080,"Yes, burden off my shoulders! Haha",en,SMS Upload,2011/4,pending,
+239,33973,NUS_SMS_Corpus_2015,23856,Hahaha yeah get new software.,en,SMS Upload,2011/4,pending,
+240,6028,NUS_SMS_Corpus_2015,16147,Me juz went shopping wif my frens yesterday so today stay at home lor... Ü all wanna meet up...,en,unknown,2003/4,pending,
+241,24426,NUS_SMS_Corpus_2015,14309,Am on the lowest level,en,SMS Upload,2011/3,pending,
+242,54609,NUS_SMS_Corpus_2015,44492,Hahah I can't even tell... is this a hint about my obnoxious clicking? =P,en,SMS Upload,2014/9,pending,
+243,47762,NUS_SMS_Corpus_2015,37645,"You want to real steel tmr, it should be free,  but the catch is mustwatch with  <#>  girls",en,SMS Upload,2011/12,pending,
+244,53583,NUS_SMS_Corpus_2015,43466,"Alright, then we'll eat nowish and meet you xP",en,SMS Upload,2014/9,pending,
+245,46869,NUS_SMS_Corpus_2015,36752,Haha orh! what are you now? I'm listening to symphony  <DECIMAL> !Haha what my voice isn't exactly nice:/ haha yeah lor! Oh no! Hahahaspam dl aft exams:D,en,SMS Upload,2011/12,pending,
+246,28877,NUS_SMS_Corpus_2015,18760,Why boy boy de?haha,en,SMS Upload,2011/3,pending,
+247,50582,NUS_SMS_Corpus_2015,40465,Poke me when you reach downtairs i open door,en,SMS Export,2011/12,pending,
+248,35010,NUS_SMS_Corpus_2015,24893,Gosh are you online now?,en,SMS Upload,2011/4,pending,
+249,7468,NUS_SMS_Corpus_2015,17587,Oic... So how are you spending national day?,en,unknown,2003/4,pending,
+250,45910,NUS_SMS_Corpus_2015,35793,Haha yeah super pro! Hahaha kinda!!! Couldn't get into the concertmode haha keep talking :P hahaha was the backstage like supercrowded???,en,SMS Upload,2011/12,pending,
+251,49443,NUS_SMS_Corpus_2015,39326,YEAP!!!!!!! Lol sad HAHA. Are you okay now!,en,SMS Upload,2011/12,pending,
+252,24470,NUS_SMS_Corpus_2015,14353,To watch epl highlights. Then i drive to sch for proj meeting. Haha.Like ah xia kia loh. I changed le also leh.,en,SMS Upload,2011/3,pending,
+253,37326,NUS_SMS_Corpus_2015,27209,Baba'l need a drink bottle. B4  <#> th she can buy one. May God bles u,en,SMS Export,2011/4,pending,
+254,22123,NUS_SMS_Corpus_2015,12006,One more! Coming over! Finally! =),en,SMS Export,2011/3,pending,
+255,25236,NUS_SMS_Corpus_2015,15119,"Hey, we going clementi, u tell me what prices u wanna check?",en,SMS Upload,2011/3,pending,
+256,24088,NUS_SMS_Corpus_2015,13971,When ll you come:-),en,SMS Upload,2011/3,pending,
+257,37855,NUS_SMS_Corpus_2015,27738,"Hey yeah I am! What are you doing Saturday night? Would you want togo to a play in Saratoga with you, amber, Shevawn and me?",en,SMS Upload,2011/4,pending,
+258,46010,NUS_SMS_Corpus_2015,35893,Wow so cool! Romance?! Lol faint haha! Your sms woke me up I fellasleep in my room:P hahaha noo I'm sure its not your fault.... If notit'll be worse xD,en,SMS Upload,2011/12,pending,
+259,28872,NUS_SMS_Corpus_2015,18755,Haha. Tmr if she reply then we see how.  Else see u at 3 tmr at boonlay :),en,SMS Upload,2011/3,pending,
+260,11553,NUS_SMS_Corpus_2015,1436,Tere name se he ac0unt?,en,SMS Export,2010/12,pending,
+261,10060,NUS_SMS_Corpus_2015,20179,Hah? Why she not going?,en,unknown,2003/4,pending,
+262,48717,NUS_SMS_Corpus_2015,38600,LOL COZ I WAS WAITING FOR THE TOILET:D why!! See doctor???? I got flu): ):,en,SMS Upload,2011/12,pending,
+263,5173,NUS_SMS_Corpus_2015,15292,"ve been waking at 930.. :oS 730 will do just fine, thanks. :o)",en,unknown,2003/4,pending,
+264,54471,NUS_SMS_Corpus_2015,44354,Was I supposed to text? D= D= omg I'm the worst,en,SMS Upload,2014/9,pending,
+265,23511,NUS_SMS_Corpus_2015,13394,Why? Chumma called?,en,SMS Upload,2011/3,pending,
+266,15304,NUS_SMS_Corpus_2015,5187,Ic hows that cube,en,SMS Export,2011/1,pending,
+267,54864,NUS_SMS_Corpus_2015,44747,Wait we'll talk later.. we have a break at the same time right?,en,SMS Upload,2014/9,pending,
+268,14014,NUS_SMS_Corpus_2015,3897,I will always choose a lazy person to do a difficult job because,en,SMS Export,2011/1,pending,
+269,32446,NUS_SMS_Corpus_2015,22329,Haha where got work? Only got weekly allowance from dad.,en,SMS Upload,2011/4,pending,
+270,29652,NUS_SMS_Corpus_2015,19535,Reached home le dear:-)  love u!!,en,SMS Upload,2011/3,pending,
+271,40935,NUS_SMS_Corpus_2015,30818,Bout 7. U finished alr? Wan gym today?,en,SMS Upload,2011/11,pending,
+272,21178,NUS_SMS_Corpus_2015,11061,He's your date. They really want u to start playing again,en,SMS Upload,2011/3,pending,
+273,53600,NUS_SMS_Corpus_2015,43483,"Sure, can you take our the meat?",en,SMS Upload,2014/9,pending,
+274,50228,NUS_SMS_Corpus_2015,40111,No lah! Haha maybe meet up tmr or sth! Omg the half frozen ice creamtastes very good! Haha wow so fast O.O,en,SMS Upload,2011/12,pending,
+275,23857,NUS_SMS_Corpus_2015,13740,sure! :-) Take care! :-*,en,SMS Upload,2011/3,pending,
+276,49618,NUS_SMS_Corpus_2015,39501,Woohoo reaching!,en,SMS Upload,2011/12,pending,
+277,46350,NUS_SMS_Corpus_2015,36233,Haha yeah! I think I can call it my lunch! :P,en,SMS Upload,2011/12,pending,
+278,25093,NUS_SMS_Corpus_2015,14976,Haha. Okay sure.,en,SMS Upload,2011/3,pending,
+279,31391,NUS_SMS_Corpus_2015,21274,Et not counted.but the exemptions are.,en,SMS Upload,2011/3,pending,
+280,28895,NUS_SMS_Corpus_2015,18778,Dear dear how is your checkup? My tuition cancelled coz she gotremedial in school.. :*,en,SMS Upload,2011/3,pending,
+281,36218,NUS_SMS_Corpus_2015,26101,U all now at expo le??,en,SMS Upload,2011/4,pending,
+282,14374,NUS_SMS_Corpus_2015,4257,Which is your native,en,SMS Export,2011/1,pending,
+283,2741,NUS_SMS_Corpus_2015,12860,"Why u so ke qi with me, we dun pa tuo for whole day mah. I set on tues can? U wed shld be not free rite?",en,unknown,2003/4,pending,
+284,52523,NUS_SMS_Corpus_2015,42406,Mummy ka syrup lana hai jo doctor Sama likhi thi?,en,SMS Upload,2014/9,pending,
+285,21078,NUS_SMS_Corpus_2015,10961,Yo yo yo yo chicky! I'm on break :D,en,SMS Upload,2011/3,pending,
+286,48083,NUS_SMS_Corpus_2015,37966,Bye! Have a safe trip home!,en,SMS Upload,2011/12,pending,
+287,25858,NUS_SMS_Corpus_2015,15741,U wanna play badminton tml morning?,en,SMS Upload,2011/3,pending,
+288,53398,NUS_SMS_Corpus_2015,43281,Yeah! He said Jorah sucks at Dothraki,en,SMS Upload,2014/9,pending,
+289,29363,NUS_SMS_Corpus_2015,19246,Aiyo.. I so want to sayang my Chou baobei!! Dar dar I give u a bigbig hug. With kisses. Muacks!,en,SMS Upload,2011/3,pending,
+290,44070,NUS_SMS_Corpus_2015,33953,Eh when v ball? I dam white alr,en,SMS Upload,2011/11,pending,
+291,26363,NUS_SMS_Corpus_2015,16246,Anybody wants to pump tml night?,en,SMS Upload,2011/3,pending,
+292,22357,NUS_SMS_Corpus_2015,12240,Haha. Same as.today bah. Lter i call u lo. Esting macaroni now andthinking of u,en,SMS Upload,2011/3,pending,
+293,7878,NUS_SMS_Corpus_2015,17997,"Hm, any show would be fine with me... Wat ü have on after four?",en,unknown,2003/4,pending,
+294,21511,NUS_SMS_Corpus_2015,11394,"Ya, thats the thing.. We wont b able to go rit :(",en,SMS Export,2011/3,pending,
+295,44933,NUS_SMS_Corpus_2015,34816,Done yet? We gotta leave soon.,en,SMS Upload,2011/11,pending,
+296,29320,NUS_SMS_Corpus_2015,19203,Do u have any questions? Or I just buy another book for u?,en,SMS Upload,2011/3,pending,
+297,40941,NUS_SMS_Corpus_2015,30824,Hey Mr lim. I have done the patch work on a3 size paper. Do u have a3scanner to help me scan? Thks,en,SMS Upload,2011/11,pending,
+298,23804,NUS_SMS_Corpus_2015,13687,Oh cool.. so I don't have to be careful :-*,en,SMS Upload,2011/3,pending,
+299,36697,NUS_SMS_Corpus_2015,26580,May God bless you in  <#>  with his choicest blessings. Fr. Bob omi,en,SMS Export,2011/4,pending,
+300,1636,NUS_SMS_Corpus_2015,11755,Hmmm... Okie lor... Den i buy liao k...,en,unknown,2003/4,pending,

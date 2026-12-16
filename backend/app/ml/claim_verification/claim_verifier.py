@@ -1,5 +1,9 @@
-﻿import json
+import json
 import requests
+from app.ml.claim_verification.evidence_guard import (
+    validate_claim_entities,
+    detect_birthplace_conflict
+)
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
 MODEL_NAME = "qwen2.5:1.5b"
@@ -57,12 +61,20 @@ STRICT RULES:
 7. Never invent passage numbers.
 8. Use only the passage numbers supplied above.
 9. If the verdict is NOT ENOUGH INFO, evidence_used must be an empty list.
+10. Cite only the minimum passage numbers necessary to justify the verdict.
+11. Do not cite background passages that add no necessary proof.
+12. Prefer one directly conclusive passage over multiple indirectly relevant passages.
+13. Examine every passage before selecting citations.
+14. When a passage explicitly states the claim or its decisive fact, prefer it over passages containing only background information.
+15. Do not cite a passage merely because it describes the person's interests, education, intentions, or related activities.
+16. Retrieval score indicates relevance, not proof. Never use a high score alone as justification.
+17. Ensure every cited passage independently contributes necessary evidence to the verdict.
 
 Return only valid JSON:
 {{
     "label": "SUPPORTS, REFUTES, or NOT ENOUGH INFO",
     "explanation": "Short explanation based only on the evidence.",
-    "evidence_used": [3]
+    "evidence_used": []
 }}
 
 The evidence_used values must be passage numbers, not paragraph numbers.
@@ -102,13 +114,57 @@ The evidence_used values must be passage numbers, not paragraph numbers.
         if type(i) is int and 1 <= i <= len(evidence_passages)
     ))
 
+    explanation = str(result.get("explanation", ""))
+
+    # Check every retrieved passage for an explicit birthplace contradiction,
+    # even when the language model abstains or provides no citations.
+    birthplace_match = next(
+        (
+            (index, country)
+            for index, item in enumerate(evidence_passages, start=1)
+            if (country := detect_birthplace_conflict(claim, item["text"]))
+        ),
+        None
+    )
+
+    if birthplace_match:
+        passage_number, birthplace = birthplace_match
+        label = "REFUTES"
+        evidence_used = [passage_number]
+        explanation = (
+            "The claim states a different birthplace, while the retrieved "
+            "evidence explicitly identifies the person as "
+            + birthplace.title()
+            + "-born."
+        )
+
+    elif label in {"SUPPORTS", "REFUTES"} and evidence_used:
+        cited_texts = [
+            evidence_passages[i - 1]["text"]
+            for i in evidence_used
+        ]
+
+        is_grounded, missing_terms = validate_claim_entities(
+            claim, cited_texts
+        )
+
+        if not is_grounded:
+            label = "NOT ENOUGH INFO"
+            evidence_used = []
+            explanation = (
+                "The cited evidence does not contain these key claim terms: "
+                + ", ".join(missing_terms)
+                + ". The verdict was withheld because the evidence "
+                  "could not be adequately grounded."
+            )
+
     if label == "NOT ENOUGH INFO":
         evidence_used = []
 
     evidence_details = [
         {
             "passage_number": i,
-            "article": evidence_passages[i - 1].get("article"),
+            "article": evidence_passages[i - 1].get("resolved_title") or evidence_passages[i - 1].get("article"),
             "paragraph_index": evidence_passages[i - 1].get(
                 "paragraph_index"
             ),
@@ -119,7 +175,11 @@ The evidence_used values must be passage numbers, not paragraph numbers.
 
     return {
         "label": label,
-        "explanation": str(result.get("explanation", "")),
+        "explanation": explanation,
         "evidence_used": evidence_used,
         "evidence_details": evidence_details
     }
+
+
+
+

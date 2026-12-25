@@ -1,0 +1,80 @@
+{
+  "dataset": "TrustLens URL features",
+  "split": "existing hostname-grouped 80:20 split",
+  "random_state": 42,
+  "training_records": 187856,
+  "testing_records": 47514,
+  "feature_count": 18,
+  "positive_class": "phishing (label 0)",
+  "results": [
+    {
+      "model": "Random Forest (existing)",
+      "accuracy": 0.9949488571789368,
+      "phishing_precision": 0.9965185838972247,
+      "phishing_recall": 0.99175287917236,
+      "phishing_f1": 0.9941300200557648,
+      "roc_auc": 0.9976825098505997,
+      "pr_auc": 0.9981281439829949,
+      "confusion_matrix_labels": [
+        "phishing",
+        "legitimate"
+      ],
+      "confusion_matrix": [
+        [
+          26951,
+          71
+        ],
+        [
+          169,
+          20323
+        ]
+      ]
+    },
+    {
+      "model": "Extra Trees",
+      "accuracy": 0.9950751357494633,
+      "phishing_precision": 0.9968118501079066,
+      "phishing_recall": 0.99175287917236,
+      "phishing_f1": 0.9942759295499022,
+      "roc_auc": 0.9969431685950818,
+      "pr_auc": 0.9972804922239811,
+      "confusion_matrix_labels": [
+        "phishing",
+        "legitimate"
+      ],
+      "confusion_matrix": [
+        [
+          26957,
+          65
+        ],
+        [
+          169,
+          20323
+        ]
+      ]
+    },
+    {
+      "model": "HistGradientBoosting",
+      "accuracy": 0.9955592036031485,
+      "phishing_precision": 0.9974003041153676,
+      "phishing_recall": 0.9922896740191294,
+      "phishing_f1": 0.994838425597495,
+      "roc_auc": 0.9981349999038529,
+      "pr_auc": 0.9985065775396232,
+      "confusion_matrix_labels": [
+        "phishing",
+        "legitimate"
+      ],
+      "confusion_matrix": [
+        [
+          26969,
+          53
+        ],
+        [
+          158,
+          20334
+        ]
+      ]
+    }
+  ]
+}

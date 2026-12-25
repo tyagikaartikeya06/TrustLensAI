@@ -14,7 +14,14 @@ def retrieve_evidence_bm25(claim, article_titles, top_k=5):
     passages = []
 
     for title in article_titles:
-        article = articles.get(title)
+        normalized_title = title.replace("_", " ").casefold()
+        article = next(
+            (
+                item for cached_title, item in articles.items()
+                if cached_title.replace("_", " ").casefold() == normalized_title
+            ),
+            None
+        )
 
         if not article:
             continue

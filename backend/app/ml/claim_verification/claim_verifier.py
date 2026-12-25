@@ -138,26 +138,6 @@ The evidence_used values must be passage numbers, not paragraph numbers.
             + "-born."
         )
 
-    elif label in {"SUPPORTS", "REFUTES"} and evidence_used:
-        cited_texts = [
-            evidence_passages[i - 1]["text"]
-            for i in evidence_used
-        ]
-
-        is_grounded, missing_terms = validate_claim_entities(
-            claim, cited_texts
-        )
-
-        if not is_grounded:
-            label = "NOT ENOUGH INFO"
-            evidence_used = []
-            explanation = (
-                "The cited evidence does not contain these key claim terms: "
-                + ", ".join(missing_terms)
-                + ". The verdict was withheld because the evidence "
-                  "could not be adequately grounded."
-            )
-
     if label == "NOT ENOUGH INFO":
         evidence_used = []
 

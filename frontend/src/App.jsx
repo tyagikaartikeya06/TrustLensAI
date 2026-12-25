@@ -9,62 +9,60 @@ function App() {
   const [message, setMessage] = useState('')
   const [source, setSource] = useState('whatsapp')
   const [url, setUrl] = useState('')
+  const [claim, setClaim] = useState('')
+  const [articleTitles, setArticleTitles] = useState('')
+  const [topK, setTopK] = useState(5)
+
   const [messageResult, setMessageResult] = useState(null)
   const [urlResult, setUrlResult] = useState(null)
+  const [claimResult, setClaimResult] = useState(null)
+
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
 
-  async function scanMessage(e) {
-    e.preventDefault()
-    setLoading(true)
-    setError('')
-    setMessageResult(null)
+  async function callApi(endpoint, payload) {
+    const response = await fetch(`${API}/${endpoint}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    })
 
-    try {
-      const response = await fetch(`${API}/messages/analyze`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message, source })
-      })
+    const data = await response.json().catch(() => ({}))
 
-      if (!response.ok) throw new Error('Message analysis failed.')
-      setMessageResult(await response.json())
-    } catch (err) {
-      setError(err.message + ' Check whether the backend is running.')
-    } finally {
-      setLoading(false)
+    if (!response.ok) {
+      throw new Error(
+        data.detail || `Request failed (${response.status})`
+      )
     }
+
+    return data
   }
 
-  async function scanUrl(e) {
+  async function runAnalysis(e, endpoint, payload, setter) {
     e.preventDefault()
     setLoading(true)
     setError('')
-    setUrlResult(null)
+    setter(null)
 
     try {
-      const response = await fetch(`${API}/urls/analyze`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ url })
-      })
-
-      if (!response.ok) throw new Error('URL analysis failed.')
-      setUrlResult(await response.json())
+      const result = await callApi(endpoint, payload)
+      setter(result)
     } catch (err) {
-      setError(err.message + ' Check whether the backend is running.')
+      setError(err.message || 'Analysis failed. Check the backend.')
     } finally {
       setLoading(false)
     }
   }
 
   const navigation = [
-    { id: 'overview', icon: '◫', label: 'Overview' },
+    { id: 'overview', icon: '◉', label: 'Overview' },
     { id: 'message', icon: '✉', label: 'Message Scanner' },
-    { id: 'url', icon: '↗', label: 'URL Scanner' }
+    { id: 'url', icon: '↗', label: 'URL Scanner' },
+    { id: 'claim', icon: '✓', label: 'Claim Verification' }
   ]
 
-  const result = activeTab === 'message' ? messageResult : urlResult
+  const pageTitle =
+    navigation.find(item => item.id === activeTab)?.label
 
   return (
     <div className="app-shell">
@@ -98,7 +96,7 @@ function App() {
         <div className="sidebar-bottom">
           <div className="system-status">
             <span className="status-dot"></span>
-            API integration configured
+            API configured
           </div>
           <small>TRUSTLENS AI · Prototype v1.0</small>
         </div>
@@ -108,13 +106,9 @@ function App() {
         <header className="topbar">
           <div>
             <div className="breadcrumb">Workspace / {activeTab}</div>
-            <h3>
-              {navigation.find(item => item.id === activeTab)?.label}
-            </h3>
+            <h3>{pageTitle}</h3>
           </div>
-          <div className="topbar-right">
-            <span className="user-avatar">TL</span>
-          </div>
+          <div className="user-avatar">TL</div>
         </header>
 
         {error && <div className="error-banner">⚠ {error}</div>}
@@ -123,54 +117,56 @@ function App() {
           <section className="page">
             <div className="welcome">
               <div>
-                <span className="eyebrow">DIGITAL SAFETY INTELLIGENCE</span>
+                <span className="eyebrow">
+                  DIGITAL SAFETY INTELLIGENCE
+                </span>
                 <h1>See the Evidence.<br />Understand the Risk.</h1>
                 <p>
-                  Analyse suspicious messages and URLs with transparent,
-                  evidence-based risk indicators.
+                  Analyse suspicious messages, URLs and factual claims
+                  through machine learning, risk indicators and retrieved
+                  evidence.
                 </p>
               </div>
-              <div className="hero-symbol">⌁</div>
+              <div className="hero-symbol">⌕</div>
             </div>
 
             <div className="section-heading">
-              <div>
-                <h2>Analysis modules</h2>
-                <p>Choose what you want to examine.</p>
-              </div>
+              <h2>Analysis modules</h2>
+              <p>Choose what you want to examine.</p>
             </div>
 
             <div className="module-grid">
-              <button className="module-card" onClick={() => setActiveTab('message')}>
-                <div className="module-icon purple">✉</div>
-                <h3>Message Analysis</h3>
-                <p>Inspect suspicious messages for urgency, OTP requests,
-                  prize scams and payment-related indicators.</p>
-                <span className="module-link">Open scanner →</span>
-              </button>
+              <ModuleCard
+                color="purple"
+                icon="✉"
+                title="Message Analysis"
+                description="Inspect messages for spam, impersonation, urgency, OTP and payment-related indicators."
+                onClick={() => setActiveTab('message')}
+              />
 
-              <button className="module-card" onClick={() => setActiveTab('url')}>
-                <div className="module-icon blue">↗</div>
-                <h3>URL Risk Analysis</h3>
-                <p>Examine URLs for insecure protocols, sensitive keywords,
-                  IP-based hosts and shortened links.</p>
-                <span className="module-link">Open scanner →</span>
-              </button>
+              <ModuleCard
+                color="blue"
+                icon="↗"
+                title="URL Risk Analysis"
+                description="Examine URLs using a phishing classifier, heuristic indicators and SHAP explanations."
+                onClick={() => setActiveTab('url')}
+              />
 
-              <div className="module-card disabled-card">
-                <div className="module-icon green">⌕</div>
-                <h3>Claim Verification</h3>
-                <p>Evidence-grounded factual claim verification.</p>
-                <span className="coming-soon">Planned module</span>
-              </div>
+              <ModuleCard
+                color="green"
+                icon="✓"
+                title="Claim Verification"
+                description="Assess factual claims using retrieved passages and evidence-grounded verification."
+                onClick={() => setActiveTab('claim')}
+              />
             </div>
 
             <div className="notice">
               <strong>Research prototype</strong>
               <p>
-                Current message and URL analysis uses rule-based indicators.
-                Results are preliminary and do not establish that a message
-                or website is fraudulent or safe.
+                TRUSTLENS AI provides preliminary assessments. Model
+                predictions, heuristic indicators and retrieved evidence
+                are not guarantees of safety or factual correctness.
               </p>
             </div>
           </section>
@@ -181,12 +177,23 @@ function App() {
             <span className="eyebrow">MESSAGE INTELLIGENCE</span>
             <h1 className="page-title">Message Scanner</h1>
             <p className="page-description">
-              Submit a suspicious message to identify potential risk indicators.
+              Identify possible spam, impersonation and fraud indicators.
             </p>
 
-            <form className="scanner-card" onSubmit={scanMessage}>
+            <form
+              className="scanner-card"
+              onSubmit={e => runAnalysis(
+                e,
+                'messages/analyze',
+                { message, source },
+                setMessageResult
+              )}
+            >
               <label>Message source</label>
-              <select value={source} onChange={e => setSource(e.target.value)}>
+              <select
+                value={source}
+                onChange={e => setSource(e.target.value)}
+              >
                 <option value="whatsapp">WhatsApp</option>
                 <option value="instagram">Instagram</option>
                 <option value="facebook">Facebook</option>
@@ -199,7 +206,7 @@ function App() {
               <textarea
                 value={message}
                 onChange={e => setMessage(e.target.value)}
-                placeholder="Paste the message you want TRUSTLENS AI to analyse..."
+                placeholder="Paste the message you want to analyse..."
                 minLength={3}
                 maxLength={5000}
                 required
@@ -214,7 +221,7 @@ function App() {
             </form>
 
             {messageResult && (
-              <ResultPanel result={messageResult} />
+              <MessageResults result={messageResult} />
             )}
           </section>
         )}
@@ -224,10 +231,18 @@ function App() {
             <span className="eyebrow">URL INTELLIGENCE</span>
             <h1 className="page-title">URL Risk Scanner</h1>
             <p className="page-description">
-              Examine a URL for potentially suspicious characteristics.
+              Evaluate phishing probability and inspect model explanations.
             </p>
 
-            <form className="scanner-card" onSubmit={scanUrl}>
+            <form
+              className="scanner-card"
+              onSubmit={e => runAnalysis(
+                e,
+                'urls/analyze',
+                { url },
+                setUrlResult
+              )}
+            >
               <label>Website URL</label>
               <input
                 type="text"
@@ -247,9 +262,76 @@ function App() {
               </div>
             </form>
 
-            {urlResult && (
-              <ResultPanel result={urlResult} />
-            )}
+            {urlResult && <URLResults result={urlResult} />}
+          </section>
+        )}
+
+        {activeTab === 'claim' && (
+          <section className="page">
+            <span className="eyebrow">EVIDENCE INTELLIGENCE</span>
+            <h1 className="page-title">Claim Verification</h1>
+            <p className="page-description">
+              Examine a factual claim against retrieved Wikipedia evidence.
+            </p>
+
+            <form
+              className="scanner-card"
+              onSubmit={e => {
+                const titles = articleTitles
+                  .split(',')
+                  .map(title => title.trim())
+                  .filter(Boolean)
+
+                runAnalysis(
+                  e,
+                  'claims/verify',
+                  { claim, article_titles: titles, top_k: Number(topK) },
+                  setClaimResult
+                )
+              }}
+            >
+              <label>Factual claim</label>
+              <textarea
+                value={claim}
+                onChange={e => setClaim(e.target.value)}
+                placeholder="Example: Alexandra Daddario is an actress."
+                minLength={5}
+                maxLength={2000}
+                required
+              />
+
+              <label>Wikipedia article titles</label>
+              <input
+                type="text"
+                value={articleTitles}
+                onChange={e => setArticleTitles(e.target.value)}
+                placeholder="Example: Alexandra Daddario"
+                required
+              />
+              <small className="field-help">
+                Separate multiple article titles using commas.
+                Use relevant article titles for evidence retrieval.
+              </small>
+
+              <label>Maximum evidence passages</label>
+              <select
+                value={topK}
+                onChange={e => setTopK(Number(e.target.value))}
+              >
+                {[3, 5, 7, 10].map(value => (
+                  <option key={value} value={value}>{value}</option>
+                ))}
+              </select>
+
+              <div className="input-footer">
+                <span>Evidence-based assessment</span>
+                <button className="primary-button" disabled={loading}>
+                  {loading ? 'Verifying...' : 'Verify claim →'}
+                </button>
+              </div>
+            </form>
+
+            {claimResult && <ClaimResults result={claimResult} />}
           </section>
         )}
       </main>
@@ -257,59 +339,238 @@ function App() {
   )
 }
 
-function ResultPanel({ result }) {
-  const analysis = result.analysis
-  const indicators = analysis.indicators || []
+function ModuleCard({ color, icon, title, description, onClick }) {
+  return (
+    <button className="module-card" onClick={onClick}>
+      <div className={`module-icon ${color}`}>{icon}</div>
+      <h3>{title}</h3>
+      <p>{description}</p>
+      <span className="module-link">Open module →</span>
+    </button>
+  )
+}
+
+function Metric({ label, value }) {
+  return (
+    <div>
+      <strong>{value ?? 'N/A'}</strong>
+      <span>{label}</span>
+    </div>
+  )
+}
+
+function MessageResults({ result }) {
+  const fraud = result.fraud_analysis || {}
+  const spam = result.spam_analysis || {}
+  const indicators = fraud.indicators || []
 
   return (
     <section className="result-card">
-      <div className="result-header">
-        <div>
-          <span className="eyebrow">ANALYSIS COMPLETE</span>
-          <h2>Analysis results</h2>
-        </div>
-        <span className={`risk-badge ${indicators.length ? 'warning' : 'neutral'}`}>
-          {result.risk_level.replaceAll('_', ' ')}
-        </span>
-      </div>
+      <ResultHeading
+        title="Message assessment"
+        verdict={result.verdict}
+      />
 
       <div className="result-summary">
-        <div>
-          <strong>{indicators.length}</strong>
-          <span>Indicators detected</span>
-        </div>
-        <div>
-          <strong>{result.module === 'message_analysis' ? 'Message' : 'URL'}</strong>
-          <span>Analysis type</span>
-        </div>
+        <Metric label="Risk score" value={`${result.risk_score}%`} />
+        <Metric label="Confidence" value={`${result.confidence}%`} />
+        <Metric label="Uncertainty" value={`${result.uncertainty}%`} />
       </div>
 
-      <h3>Detected indicators</h3>
+      <h3>Assessment explanation</h3>
+      <p className="empty-result">{result.explanation}</p>
 
-      {indicators.length === 0 ? (
-        <p className="empty-result">
-          No indicators from the current rule set were detected.
-          This does not guarantee safety.
-        </p>
-      ) : (
+      <h3>Spam model assessment</h3>
+      <div className="result-summary">
+        <Metric label="Prediction" value={spam.prediction} />
+        <Metric label="Model" value={spam.model} />
+      </div>
+      <p className="empty-result">{spam.message}</p>
+
+      <h3>Fraud indicators</h3>
+      {indicators.length ? (
         indicators.map((item, index) => (
-          <div className="indicator" key={index}>
-            <span className="indicator-icon">!</span>
-            <div>
-              <strong>{item.type.replaceAll('_', ' ')}</strong>
-              <p>{item.reason}</p>
-              {item.matched_keywords && (
-                <small>Matched: {item.matched_keywords.join(', ')}</small>
-              )}
-            </div>
-          </div>
+          <Indicator key={index} item={item} />
         ))
+      ) : (
+        <p className="empty-result">No fraud indicators detected.</p>
+      )}
+
+      <p className="result-disclaimer">{result.distinction_note}</p>
+    </section>
+  )
+}
+
+function URLResults({ result }) {
+  const ml = result.ml_assessment || {}
+  const heuristic = result.heuristic_assessment || {}
+  const explanation = ml.explanation || {}
+
+  return (
+    <section className="result-card">
+      <ResultHeading
+        title="URL risk assessment"
+        verdict={ml.prediction || 'Assessment unavailable'}
+      />
+
+      <p className="empty-result">
+        <strong>URL:</strong> {result.url_details?.original_url}
+        <br />
+        <strong>Hostname:</strong> {result.url_details?.hostname}
+      </p>
+
+      <div className="result-summary">
+        <Metric
+          label="Phishing probability"
+          value={`${((ml.phishing_probability ?? 0) * 100).toFixed(2)}%`}
+        />
+        <Metric
+          label="Legitimate probability"
+          value={`${((ml.legitimate_probability ?? 0) * 100).toFixed(2)}%`}
+        />
+      </div>
+
+      <h3>Heuristic indicators</h3>
+      {(heuristic.indicators || []).length ? (
+        heuristic.indicators.map((item, index) => (
+          <Indicator key={index} item={item} />
+        ))
+      ) : (
+        <p className="empty-result">No heuristic indicators detected.</p>
+      )}
+
+      <h3>SHAP explanation</h3>
+      {explanation.status === 'success' ? (
+        <>
+          <p className="field-help">
+            Positive SHAP values push the model towards phishing.
+            Negative values push it towards legitimate.
+          </p>
+          <FactorList
+            title="Factors pushing towards phishing"
+            factors={explanation.top_phishing_factors}
+          />
+          <FactorList
+            title="Factors pushing towards legitimate"
+            factors={explanation.top_legitimate_factors}
+          />
+        </>
+      ) : (
+        <p className="empty-result">
+          {explanation.message || 'SHAP explanation unavailable.'}
+        </p>
       )}
 
       <p className="result-disclaimer">
-        These are preliminary rule-based indicators, not proof of fraud.
+        Model probabilities are estimates, not guarantees that a website
+        is safe or malicious.
       </p>
     </section>
+  )
+}
+
+function ClaimResults({ result }) {
+  const verdict = result.verdict || 'UNKNOWN'
+  const used = result.evidence_used || []
+  const evidence = result.evidence_details || []
+
+  return (
+    <section className="result-card">
+      <ResultHeading title="Claim assessment" verdict={verdict} />
+
+      <p className="empty-result">
+        <strong>Claim:</strong> {result.claim}
+      </p>
+
+      <h3>Explanation</h3>
+      <p className="empty-result">{result.explanation}</p>
+
+      <h3>Evidence used by verifier</h3>
+      <p className="field-help">
+        Referenced passage numbers: {used.length ? used.join(', ') : 'None'}
+      </p>
+
+      {evidence.length ? evidence.map((item, index) => (
+        <div className="evidence-item" key={`${item.passage_number}-${index}`}>
+          <div className="evidence-meta">
+            Passage {item.passage_number}
+            {item.article ? ` · ${item.article}` : ''}
+            {item.paragraph_index != null
+              ? ` · Paragraph ${item.paragraph_index}`
+              : ''}
+            {used.includes(item.passage_number) ? ' · Cited by verifier' : ''}
+          </div>
+          <p>{item.text}</p>
+        </div>
+      )) : (
+        <p className="empty-result">No evidence passages were returned.</p>
+      )}
+
+      <p className="result-disclaimer">
+        Retrieved evidence and model verdicts may be incomplete or incorrect.
+        Review the cited passages before relying on the assessment.
+      </p>
+    </section>
+  )
+}
+
+function ResultHeading({ title, verdict }) {
+  const normalized = String(verdict).toLowerCase()
+  const warning = [
+    'phishing',
+    'refutes',
+    'likely fraudulent or false',
+    'suspicious'
+  ].some(term => normalized.includes(term))
+
+  return (
+    <div className="result-header">
+      <div>
+        <span className="eyebrow">ANALYSIS COMPLETE</span>
+        <h2>{title}</h2>
+      </div>
+      <span className={`risk-badge ${warning ? 'warning' : 'neutral'}`}>
+        {verdict}
+      </span>
+    </div>
+  )
+}
+
+function Indicator({ item }) {
+  return (
+    <div className="indicator">
+      <span className="indicator-icon">!</span>
+      <div>
+        <strong>
+          {String(item.type || 'Indicator').replaceAll('_', ' ')}
+          {item.severity ? ` · ${item.severity}` : ''}
+        </strong>
+        <p>{item.reason}</p>
+        {item.matched_keywords?.length > 0 && (
+          <small>Matched: {item.matched_keywords.join(', ')}</small>
+        )}
+      </div>
+    </div>
+  )
+}
+
+function FactorList({ title, factors = [] }) {
+  return (
+    <>
+      <h3>{title}</h3>
+      {factors.length ? factors.map((factor, index) => (
+        <div className="evidence-item" key={`${factor.feature}-${index}`}>
+          <strong>{String(factor.feature).replaceAll('_', ' ')}</strong>
+          <p>
+            Feature value: {Number(factor.feature_value).toFixed(4)}
+            {' · '}
+            SHAP value: {Number(factor.shap_value).toFixed(5)}
+          </p>
+        </div>
+      )) : (
+        <p className="empty-result">No factors available.</p>
+      )}
+    </>
   )
 }
 

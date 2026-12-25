@@ -519,3 +519,79 @@ nav {
   .input-footer { align-items: flex-start; flex-direction: column; }
   .error-banner { margin: 15px; }
 }
+
+/* TRUSTLENS AI - Extended analysis components */
+
+.field-help {
+  display: block;
+  color: #8294b0;
+  font-size: 11px;
+  line-height: 1.7;
+  margin: -13px 0 20px;
+}
+
+.evidence-item {
+  padding: 15px;
+  margin: 10px 0;
+  background: #0b1322;
+  border: 1px solid #293b59;
+  border-radius: 9px;
+}
+
+.evidence-item strong {
+  color: #b7cbf5;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.evidence-item p {
+  color: #aab8ce;
+  font-size: 11px;
+  line-height: 1.8;
+  margin-top: 7px;
+  overflow-wrap: anywhere;
+}
+
+.evidence-meta {
+  color: #8fb0ff;
+  font-size: 10px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.risk-badge {
+  max-width: 230px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.result-summary {
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+}
+
+.scanner-card .field-help {
+  margin-top: -15px;
+}
+
+.module-card {
+  cursor: pointer;
+}
+
+.primary-button {
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .result-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .risk-badge {
+    max-width: 100%;
+  }
+
+  .result-summary {
+    grid-template-columns: 1fr 1fr;
+  }
+}

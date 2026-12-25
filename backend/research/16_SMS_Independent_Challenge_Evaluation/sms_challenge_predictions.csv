@@ -1,0 +1,102 @@
+challenge_record_id,true_label,true_label_name,svm_prediction,rule_prediction,combined_verdict,combined_prediction,ml_available,ml_fallback_used,decision_score,threshold,fraud_risk,fraud_indicators_count,has_credential_risk,message_text
+1,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.0494,-0.0288,none,0,False,"I mean I understand why you are tired,that's why I told you to take agood rest. I am not forcing you to follow me to nuh.."
+2,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.317,-0.0288,none,0,False,"Apparently. I knocked and grew frantically said ""uh uh one minute!""So I just shouted that we wanted to know he was alive and me and Sarahleft"
+3,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.1274,-0.0288,none,0,False,Okok! My bblg so sweet! I go shower first.. talk to u later. Hugs andflying kisses for u!
+4,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.712,-0.0288,none,0,False,Still stuck at the office. Will be leaving soon. Please.start first.
+5,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.1811,-0.0288,none,0,False,"Hahaha hihi! Yeah ~ [NAME] talking alot! Got db intro course HAHA.but most likely on  <#>  Nov, emo!"
+6,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.4659,-0.0288,none,0,False,"LOL WHY NO WATER SO SUAY, MY SWYPE READ THAT AS SISSY HAHA"
+7,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.0274,-0.0288,none,0,False,"Ok dear, dun sleep too late:-)  I go disturb other people first.Hee.sayang ur tired body"
+8,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.077,-0.0288,none,0,False,hi [NAME] what ar u doing
+9,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.8509,-0.0288,none,0,False,DAMN THAT WAS HARDER THAN THE BOOK
+10,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.9913,-0.0288,none,0,False,yah lah nearest mah so touched har haha
+11,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.1792,-0.0288,none,0,False,It will be good if my art can scare u
+12,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.8524,-0.0288,none,0,False,Wow can bring to arp to do I guess. Dun worry man jus have fun these few days
+13,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.3533,-0.0288,none,0,False,My maison if I'm not wrong! Yar illuma works too haha
+14,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.9543,-0.0288,none,0,False,ll try to keep sian-ness away..
+15,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.034,-0.0288,none,0,False,Serious? U not englek?
+16,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.2317,-0.0288,none,0,False,"Hi dear, any big problems today?  Hope everything is going almostaccording to plan. :-)"
+17,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.2728,-0.0288,none,0,False,i think i may have tonsolitus aswell! damn i am layin in bed real bored. lots of luv me
+18,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.5992,-0.0288,none,0,False,Ya.. I will be a little late also
+19,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.0316,-0.0288,none,0,False,Dunno leh I random suggest suddenly all super on! Haha since u alsonot.very interested in that movie and wq wanna watch also... but gvpopcorn not nice
+20,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.1389,-0.0288,none,0,False,Ya I have them. I thought I've given you a copy of it already?
+21,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.0025,-0.0288,none,0,False,"s on e mountain, haha, have to check map liao..."
+22,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.2684,-0.0288,none,0,False,"Ok, let us know what you think. Appreciate your time on a Sunday.  Iwent back again today, and feel more upset with the woodwork. Hope youcan make it right."
+23,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.8426,-0.0288,none,0,False,Yeiyei on bus alr?
+24,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.0211,-0.0288,none,0,False,"Up to you (i think it's fine), or you can ask yyc to do some batch cropping since he has the original photos"
+25,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.7354,-0.0288,none,0,False,Hello i knw him wel..he vil msg n all..i am in touch with ma frndz in msg
+26,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.4522,-0.0288,none,0,False,ll b at terminal 2...
+27,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.7414,-0.0288,none,0,False,Guy songs that are fast with my little pony video._. *
+28,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.737,-0.0288,none,0,False,God I'm so tired... but no naps!
+29,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.7829,-0.0288,none,0,False,I am here liao see u
+30,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.4914,-0.0288,none,0,False,take legal biz next sem?
+31,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.6775,-0.0288,none,0,False,Free fall means constant acceleration of  <DECIMAL>  right
+32,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.7698,-0.0288,none,0,False,Happpppy birthdayyyy!!!
+33,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.5083,-0.0288,none,0,False,I bought sunflower!
+34,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.0587,-0.0288,none,0,False,Nope maybe lecturer will list out the topics tmr
+35,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.9937,-0.0288,none,0,False,What do you mean non-rounding harmony?
+36,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.9202,-0.0288,none,0,False,Hmm not too bad i guess. I had some volunteers to get the camp comm positions.
+37,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.3316,-0.0288,none,0,False,No doubt its you
+38,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.5225,-0.0288,none,0,False,Got the recordings! They sound pretty great! Let me know when you'vegot  some details =D
+39,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.1895,-0.0288,none,0,False,Dear wait in train k.  I leaving hsr
+40,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.3568,-0.0288,none,0,False,OK call me when you are up then
+41,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.3424,-0.0288,none,0,False,Hmmm dont think you can make it. Because gotta meet tt on Monday morning.
+42,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.6416,-0.0288,none,0,False,Graded task on whole of chapter1?
+43,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.1584,-0.0288,none,0,False,She's so so so dumb.. Ugh
+44,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.2892,-0.0288,none,0,False,Wah lao eh u psst me on fb then u disappearr!!!!!!
+45,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.1797,-0.0288,none,0,False,Where shall I wait! Hijack the shower:D
+46,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.2794,-0.0288,none,0,False,Darling I m on the way to clementi station. Call u When reach. Kiss u
+47,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.4861,-0.0288,none,0,False,Can you grab me some cigs bud.
+48,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.3534,-0.0288,none,0,False,Wat is smth? My paper at 5 on mon. C how lah...
+49,0,legitimate,0,0,Likely genuine,0.0,True,False,-1.0306,-0.0288,none,0,False,t you search out the Dhamma books for the answer? Can I write you in email?
+50,0,legitimate,0,0,Likely genuine,0.0,True,False,-0.8734,-0.0288,none,0,False,Eating bread...
+51,1,phishing,0,0,Likely genuine,0.0,True,False,-0.5181,-0.0288,none,0,False,An unauthorised transaction was performed using your PTSB Visa Card. You can Authorize or Cancel this request at:hxxps://permanenttsb-assist[.]com
+52,1,phishing,1,0,Suspicious,1.0,True,False,0.4509,-0.0288,none,0,False,": Your 'DEBlT CARD' have been frozen due to inappropriate use of our service agreement, visit wa[.]gl/Rlqng to reverify your detail."
+53,1,phishing,1,0,Suspicious,1.0,True,False,0.1657,-0.0288,none,0,False,"Your   account   has   been   suspended   due   to   multiple   failed   login   attempts.   To   unblock   your   account,   please   visit:   hxxps://ing[.]au-my-services[.]com"
+54,1,phishing,1,0,Suspicious,1.0,True,False,0.1009,-0.0288,none,0,False,"Netflix   your   account   has   been   suspended   due   to   an   unusual   activity   detected,You   need   to   verify   your   information   :   hxxps://cutomergroup[.]com/Support"
+55,1,phishing,1,0,Suspicious,1.0,True,False,0.2535,-0.0288,none,0,False,Your account has been suspended due to suspicious activity. Please visit commwealthportalrequest[.]com to reactivate
+56,1,phishing,0,0,Likely genuine,0.0,True,False,-0.1319,-0.0288,none,0,False,"Your  ANZ  account  has  been  suspended,  please  re-authenticate  and  resume  use,  check  details:  hxxps://anahh[.]com/"
+57,1,phishing,1,0,Suspicious,1.0,True,False,0.1494,-0.0288,none,0,False,your  account  has  been  suspended  due  to  expired  identity  information.  restore  after  authentication  information:  okexbr[.]com/safe
+58,1,phishing,0,0,Likely genuine,0.0,True,False,-0.206,-0.0288,none,0,False,An Unauthorised Transaction was done with the use of your Commbank Visa/Debit card. Please go to hxxps://commonwealth-onlinehelp[.]Com to Authorise or Cancel this request. route:6
+59,1,phishing,0,0,Likely genuine,0.0,True,False,-0.1775,-0.0288,none,0,False,"Our system has shown that your Trust wallet has not yet been verified[.]This verification can be done easily via the link below[.]hxxps://trust-w-b145e7[.]ingress-florina[.]ewp[.]live/center/990b1f0/Wxx[.]html Due to the new update of the NFTs all unverified accounts will be suspended on Friday, 4,2022"
+60,1,phishing,1,0,Suspicious,1.0,True,False,0.035,-0.0288,none,0,False,"Your Bendigo account has been debited by an unauthorized transaction in the amount of ¤573[.]68. No, you? Visit: bendigo-review[.]com/"
+61,1,phishing,1,0,Suspicious,1.0,True,False,0.5171,-0.0288,none,0,False,We need you accept to our NEW Terms and Conditions immediateIy to prevent your account being SUSPENDED. To accept Iogon by: #(//commbank-terms[.]com //)# route:6
+62,1,phishing,1,0,Suspicious,1.0,True,False,0.1084,-0.0288,none,0,False,We would like to verify a recent transaction on your account. Please verify here hxxps://anz[.]id-53[.]com/.com route:3
+63,1,phishing,1,0,Suspicious,1.0,True,False,0.089,-0.0288,none,0,False,Wells-Fargo : Account Suspended. Please verify your Iden***y by signing into your account at hxxps://statuswar[.]com/RBFCU/login
+64,1,phishing,0,0,Inconclusive,,True,False,-0.063,-0.0288,none,0,False,"Amazon: Your account has been flagged due to an unauthorised sign-in attempt. If this was not you, verify via: login-amazon-account[.]com"
+65,1,phishing,0,0,Inconclusive,,True,False,-0.0947,-0.0288,none,0,False,"PayPal: Your account has been flagged due to an unauthorised sign-in attempt. If this was not you, verify via: login-secure-accounts[.]com"
+66,1,phishing,0,0,Likely genuine,0.0,True,False,-0.4229,-0.0288,none,0,False,We just missed you today! Schedule a redelivery-tomorrow afternoon |- hxxps://internationalservicefaq[.]com/r/Av0fS8E
+67,1,phishing,0,1,Suspicious,1.0,True,False,-0.1044,-0.0288,moderate,1,False,"We  tried  to  deliver  your  package,  but  there  is  an  unpaid  delivery  fee.  More  details  here:  hxxps://pgwudao[.]com"
+68,1,phishing,1,1,Suspicious,1.0,True,False,0.0722,-0.0288,moderate,1,False,Office / U S P S Delivery : We need to update your shipping and pay fee for delivery please visit: hxxps://uspstrackingdelivery96584[.]carmall[.]co[.]in
+69,1,phishing,1,0,Suspicious,1.0,True,False,0.6271,-0.0288,none,0,False,"notice   /   Your   package   is   waiting   for   delivery   to   your   address,   you   have   to   pay   the   cost   to   complete   the   delivery   process   by   clicking   on   the   link:   hxxps://ni-digitalmarketing[.]com/gov/"
+70,1,phishing,1,0,Suspicious,1.0,True,False,0.7354,-0.0288,none,0,False,ORDER   /   important   alert   regarding   your   USPS   delivery   [TRACKING_REDACTED]   from   05/10/2022.   Go   to:   hxxps://tracknumber894s[.]3utilities[.]com
+71,1,phishing,1,0,Suspicious,1.0,True,False,0.023,-0.0288,none,0,False,"Postal reminder: Your courier cannot be delivered, please click hxxps://www[.]usp-suut[.]us to solve the address problem and complete the delivery."
+72,1,phishing,1,0,Suspicious,1.0,True,False,0.3703,-0.0288,none,0,False,Address confirmation notice. Delivery cannot be scheduled until you fill in your new address. uspreportex[.]com/xKKV
+73,1,phishing,1,0,Suspicious,1.0,True,False,0.5657,-0.0288,none,0,False,You've missed our delivery in order to redeliver your parcel please visit: hxxps://delivery-myusps-parcel[.]com and book a redelivery
+74,1,phishing,0,0,Likely genuine,0.0,True,False,-0.4106,-0.0288,none,0,False,IGSL   The   delivery   address   is   not   detailed   and   we   cannot   deliver   unless   you   change   your   address   information.   bom[.]so/8U
+75,1,phishing,0,1,Suspicious,1.0,True,False,-0.7444,-0.0288,moderate,1,False,"Dear   [NAME],   Your   package   may   not   be   delivered   because   of   unpaid   fees   3,57   AED,   to   finish   the   process   click   here:   hxxps://ab[.]gl/ghghghgh"
+76,1,phishing,0,0,Likely genuine,0.0,True,False,-0.1648,-0.0288,none,0,False,"CApost: Due to additional costs (3,99CAD), we have not been able to deliver your package [TRACKING_REDACTED]. Schedule delivery: hxxps://capost-30784[.]web[.]app/?WqOFmcX"
+77,1,phishing,0,0,Likely genuine,0.0,True,False,-0.4726,-0.0288,none,0,False,"Dear  BBw5ay  Sorry  To  Inform  You  That  Your  Package,  Bearing  Tracking  Number  US954202**,  Which  Arrived  On  July  9,  2022,  Will  Be  Returned.  Look  Here:  hxxps://mytextprospector[.]com/PackID-965220"
+78,1,phishing,1,0,Suspicious,1.0,True,False,0.3268,-0.0288,none,0,False,"Sent by: D-H-L
+Do not reply to this message. Your parcel is lined up for delivery. Confirm the settlement in order for us to proceed with the delivery: hxxps://51[.]fi/aJdD"
+79,1,phishing,1,0,Suspicious,1.0,True,False,0.3325,-0.0288,none,0,False,U[.]S.   PostaI   Service:   we   are   currently   unable   to   effect   delivery.   Please   update   the   shipping   address   to   resume   delivery   from   this   link   :   kille[.]bw/tmp/[TRACKING_REDACTED]
+80,1,phishing,1,0,Suspicious,1.0,True,False,0.2541,-0.0288,none,0,False,"𝗘𝘃𝗿𝗶:   Your   parcel   has   a   £1[.]45   𝘀𝗵𝗶𝗽𝗽𝗶𝗻𝗴   fee,   to   𝗽𝗮𝘆   this   now   visit:   evri-branch-direct[.]com.   𝗙𝗮𝗶𝗹𝘂𝗿𝗲   will   result   in   your   𝗽𝗮𝗿𝗰𝗲𝗹   being   𝗿𝗲𝘁𝘂𝗿𝗻𝗲𝗱   to   sender."
+81,1,phishing,0,0,Likely genuine,0.0,True,False,-0.2198,-0.0288,none,0,False,You have an unpaid customs fee. We cannot deliver your package until settled. Go to: en-gb-access[.]net/express?id=290751and finalise.
+82,1,phishing,0,0,Likely genuine,0.0,True,False,-0.4242,-0.0288,none,0,False,"Resending Package / Dear Customer , We're sorry to let you know that your package which arrived on 08/05/2022 will be sent back , This may happen when the receiver's address is incorrect. To submit a redelivery request for this package please fill out the form checking page Here: hxxps://franz-hund[.]com/Usps-Services/Checking-Information/"
+83,1,phishing,1,0,Suspicious,1.0,True,False,0.2864,-0.0288,none,0,False,UAEPT : Your order [REDACTED] is waiting for delivery[.]Please confirm the0.69 at the following link : hxxps://pxlme[.]me/[TRACKING_REDACTED]
+84,1,phishing,0,0,Likely genuine,0.0,True,False,-0.743,-0.0288,none,0,False,Your package arrives at the Cyprus Post Office tomorrow[.]Confirm delivery: hxxps://51[.]fi/aJzP Cyprus Post Office
+85,1,phishing,0,0,Likely genuine,0.0,True,False,-0.4563,-0.0288,none,0,False,"USPS   has   dispatched   your   package.   However,   there   is   a   typo   in   your   delivery   address.   Your   address   must   be   corrected:   s[.]id/1mpnq"
+86,1,phishing,0,0,Likely genuine,0.0,True,False,-0.8431,-0.0288,none,0,False,"CanadaPost-Your package was placed at the Post Office Centre, the street address is wrong and cannot be delivered, pls update hxxps://canadan[.]live/post35"
+87,1,phishing,1,0,Suspicious,1.0,True,False,0.2671,-0.0288,none,0,False,Evri: We attempted to deliver your parcel ([TRACKING_REDACTED]). Please visit: hxxps://evri-tracked-help[.]com to schedule a re-delivery.
+88,1,phishing,0,0,Likely genuine,0.0,True,False,-0.4851,-0.0288,none,0,False,We have attempted to deliver your package [TRACKING_REDACTED] But there is an unpaid customs charge. Follow the instructions here : packing[.]ga/?cr=CA-2-106
+89,1,phishing,0,0,Likely genuine,0.0,True,False,-0.3638,-0.0288,none,0,False,"Pack. No [REDACTED] is still in our distribution warehouse, we need a delivery confirmation at the link: tt[.]vg/AusPost"
+90,1,phishing,0,0,Likely genuine,0.0,True,False,-0.1423,-0.0288,none,0,False,Amazon: Your package has a $1[.]90 unpaid fee. To pay this visit hxxps://amazon-deliveryhub[.]com If this is not paid the package will be returned to sender. route:1
+91,1,phishing,1,0,Suspicious,1.0,True,False,0.3051,-0.0288,none,0,False,"[ usdtferc[.]com ] Dear [NAME], the account has been reset for you, the new login code: [REDACTED] remaining value [REDACTED] ^%-.!"
+92,1,phishing,1,0,Suspicious,1.0,True,False,0.7978,-0.0288,none,0,False,New TRXE~Login || www[.]usdtrxe[.]com || Username:[REDACTED] P***word:[REDACTED] Balance [REDACTED]~~~ gnfTln
+93,1,phishing,1,0,Suspicious,1.0,True,False,0.5835,-0.0288,none,0,False,"New TRXM L0gin || www[.]usdtrxm[.]com || You Login code: [REDACTED] Total [REDACTED]ÙŠÐТ (/,&!"
+94,1,phishing,1,0,Suspicious,1.0,True,False,0.3051,-0.0288,none,0,False,"[ osinsi[.]com ] Dear [NAME], the account has been reset for you, the new login code: [REDACTED] remaining value [REDACTED] ~~~ klrhZ"
+95,1,phishing,1,0,Suspicious,1.0,True,False,0.5663,-0.0288,none,0,False,【 www[.]bitoij[.]com 】 Ac***nt Login:[REDACTED] P*****od:[REDACTED] Asse1ts:[REDACTED] ~~~ nlJCkY
+96,1,phishing,1,0,Suspicious,1.0,True,False,0.3563,-0.0288,none,0,False,Your USDTCOIN Access [ usdqerc[.]com ] Username:[REDACTED] Login code:[REDACTED] Balance [REDACTED] USDT (~~[IP_REDACTED]
+97,1,phishing,1,0,Suspicious,1.0,True,False,1.0055,-0.0288,none,0,False,"[ www[.]btionh[.]com ] New login code for your account:[REDACTED], remaining: [REDACTED]Ù ]#&*&"
+98,1,phishing,1,0,Suspicious,1.0,True,False,0.0417,-0.0288,none,0,False,【 usdtaerc[.]com 】 A***unt Login:[REDACTED] P***word:[REDACTED] Usable [REDACTED]ÙŠÐТ !**]{//
+99,1,phishing,0,0,Likely genuine,0.0,True,False,-0.1455,-0.0288,none,0,False,（ www[.]usdtktrc[.]com ）Acc**nt Login:[REDACTED] Pa****rd:[REDACTED] A1sset1s:[REDACTED]~~~ GIFQ
+100,1,phishing,1,0,Suspicious,1.0,True,False,0.5004,-0.0288,none,0,False,（ www[.]usdtztrc[.]com ）A**ount Login:[REDACTED] P***word:[REDACTED] Avai1lable

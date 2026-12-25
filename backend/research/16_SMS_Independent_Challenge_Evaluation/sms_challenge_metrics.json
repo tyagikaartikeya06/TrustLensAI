@@ -1,0 +1,172 @@
+{
+  "dataset": "C:\\TrustLensAI\\backend\\research\\14_Independent_SMS_Challenge_Set\\trustlens_sms_challenge_100_v1.csv",
+  "total_records": 100,
+  "label_counts": {
+    "legitimate": 50,
+    "phishing": 50
+  },
+  "evaluation_notes": [
+    "Challenge set was not used for training or threshold tuning.",
+    "SVM-only uses the saved model and its existing threshold.",
+    "Rule-only maps any detected fraud indicator to phishing.",
+    "Combined predictions call the actual FastAPI endpoint decision function.",
+    "Suspicious is mapped to phishing; Likely genuine to legitimate.",
+    "Inconclusive predictions are abstentions and excluded from selective binary metrics.",
+    "The challenge set is a small balanced convenience sample, not a population-representative test."
+  ],
+  "svm_only": {
+    "name": "SVM-only",
+    "evaluated": 100,
+    "coverage": 1.0,
+    "accuracy": 0.79,
+    "balanced_accuracy": 0.79,
+    "precision_phishing": 1.0,
+    "recall_phishing": 0.58,
+    "f1_phishing": 0.7342,
+    "macro_f1": 0.7803,
+    "mcc": 0.6391,
+    "confusion_matrix_labels_[legitimate,phishing]": [
+      [
+        50,
+        0
+      ],
+      [
+        21,
+        29
+      ]
+    ],
+    "classification_report": {
+      "legitimate": {
+        "precision": 0.704225352112676,
+        "recall": 1.0,
+        "f1-score": 0.8264462809917356,
+        "support": 50.0
+      },
+      "phishing": {
+        "precision": 1.0,
+        "recall": 0.58,
+        "f1-score": 0.7341772151898734,
+        "support": 50.0
+      },
+      "accuracy": 0.79,
+      "macro avg": {
+        "precision": 0.852112676056338,
+        "recall": 0.79,
+        "f1-score": 0.7803117480908045,
+        "support": 100.0
+      },
+      "weighted avg": {
+        "precision": 0.8521126760563379,
+        "recall": 0.79,
+        "f1-score": 0.7803117480908045,
+        "support": 100.0
+      }
+    }
+  },
+  "rule_only": {
+    "name": "Rule-only",
+    "evaluated": 100,
+    "coverage": 1.0,
+    "accuracy": 0.53,
+    "balanced_accuracy": 0.53,
+    "precision_phishing": 1.0,
+    "recall_phishing": 0.06,
+    "f1_phishing": 0.1132,
+    "macro_f1": 0.3967,
+    "mcc": 0.1759,
+    "confusion_matrix_labels_[legitimate,phishing]": [
+      [
+        50,
+        0
+      ],
+      [
+        47,
+        3
+      ]
+    ],
+    "classification_report": {
+      "legitimate": {
+        "precision": 0.5154639175257731,
+        "recall": 1.0,
+        "f1-score": 0.6802721088435374,
+        "support": 50.0
+      },
+      "phishing": {
+        "precision": 1.0,
+        "recall": 0.06,
+        "f1-score": 0.11320754716981132,
+        "support": 50.0
+      },
+      "accuracy": 0.53,
+      "macro avg": {
+        "precision": 0.7577319587628866,
+        "recall": 0.53,
+        "f1-score": 0.39673982800667434,
+        "support": 100.0
+      },
+      "weighted avg": {
+        "precision": 0.7577319587628866,
+        "recall": 0.53,
+        "f1-score": 0.3967398280066743,
+        "support": 100.0
+      }
+    }
+  },
+  "combined_selective": {
+    "name": "Combined application (decisive cases only)",
+    "evaluated": 98,
+    "coverage": 0.98,
+    "accuracy": 0.8265,
+    "balanced_accuracy": 0.8229,
+    "precision_phishing": 1.0,
+    "recall_phishing": 0.6458,
+    "f1_phishing": 0.7848,
+    "macro_f1": 0.8198,
+    "mcc": 0.6942,
+    "confusion_matrix_labels_[legitimate,phishing]": [
+      [
+        50,
+        0
+      ],
+      [
+        17,
+        31
+      ]
+    ],
+    "classification_report": {
+      "legitimate": {
+        "precision": 0.746268656716418,
+        "recall": 1.0,
+        "f1-score": 0.8547008547008547,
+        "support": 50.0
+      },
+      "phishing": {
+        "precision": 1.0,
+        "recall": 0.6458333333333334,
+        "f1-score": 0.7848101265822784,
+        "support": 48.0
+      },
+      "accuracy": 0.826530612244898,
+      "macro avg": {
+        "precision": 0.8731343283582089,
+        "recall": 0.8229166666666667,
+        "f1-score": 0.8197554906415665,
+        "support": 98.0
+      },
+      "weighted avg": {
+        "precision": 0.8705452330185806,
+        "recall": 0.826530612244898,
+        "f1-score": 0.820468661336654,
+        "support": 98.0
+      }
+    }
+  },
+  "combined_verdict_counts": {
+    "Likely genuine": 67,
+    "Suspicious": 31,
+    "Inconclusive": 2
+  },
+  "combined_inconclusive_count": 2,
+  "ml_available_count": 100,
+  "ml_fallback_count": 0
+}

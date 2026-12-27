@@ -1,0 +1,76 @@
+{
+  "dataset": "PhiUSIIL hostname-grouped split",
+  "training_records": 187856,
+  "test_records": 47514,
+  "feature_count": 18,
+  "features": [
+    "URLLength",
+    "DomainLength",
+    "IsDomainIP",
+    "TLDLength",
+    "NoOfSubDomain",
+    "HasObfuscation",
+    "NoOfObfuscatedChar",
+    "ObfuscationRatio",
+    "NoOfLettersInURL",
+    "LetterRatioInURL",
+    "NoOfDegitsInURL",
+    "DegitRatioInURL",
+    "NoOfEqualsInURL",
+    "NoOfQMarkInURL",
+    "NoOfAmpersandInURL",
+    "NoOfOtherSpecialCharsInURL",
+    "SpacialCharRatioInURL",
+    "IsHTTPS"
+  ],
+  "label_mapping": {
+    "0": "phishing",
+    "1": "legitimate"
+  },
+  "results": {
+    "XGBoost": {
+      "model": "XGBoost",
+      "training_seconds": 3.6619,
+      "test_records": 47514,
+      "accuracy": 0.9951382750347266,
+      "phishing_precision": 0.9965687956472722,
+      "phishing_recall": 0.9921432754245559,
+      "phishing_f1": 0.9943511114371653,
+      "roc_auc": 0.9980523737116449,
+      "pr_auc": 0.9984455055933823,
+      "misclassification_rate": 0.004861724965273373,
+      "confusion_matrix_phishing_legitimate": [
+        [
+          20331,
+          161
+        ],
+        [
+          70,
+          26952
+        ]
+      ]
+    },
+    "LightGBM": {
+      "model": "LightGBM",
+      "training_seconds": 2.457,
+      "test_records": 47514,
+      "accuracy": 0.9955381571747275,
+      "phishing_precision": 0.9973025993133889,
+      "phishing_recall": 0.992338473550654,
+      "phishing_f1": 0.994814343720953,
+      "roc_auc": 0.9981736248901694,
+      "pr_auc": 0.9985325311007465,
+      "misclassification_rate": 0.004461842825272511,
+      "confusion_matrix_phishing_legitimate": [
+        [
+          20335,
+          157
+        ],
+        [
+          55,
+          26967
+        ]
+      ]
+    }
+  }
+}

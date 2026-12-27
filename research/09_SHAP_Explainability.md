@@ -1,7 +1,7 @@
 
 # Experiment 09: SHAP Explainability Analysis
 
-**Date:** 2026-12-09
+**Date:** 2026-12-27
 
 ## Objective
 
@@ -77,22 +77,3 @@ outputs and must not be treated as causal evidence.
 
 SHAP calculations and plots generated.
 Detailed interpretation pending review.
-
-## SHAP Additivity Verification
-
-The SHAP additivity property was verified by comparing the reconstructed phishing probability with the actual probability produced by the Random Forest model.
-
-**Verification results:**
-
-- Maximum absolute difference: 1.1102230246251565e-14
-- Mean absolute difference: 2.2570413420186507e-15
-- Numerical tolerance: 1e-5
-- Verification status: PASSED
-
-The reconstructed output closely matched the model's actual phishing probability across all 500 sampled records.
-
-This confirms the numerical consistency of the generated SHAP explanations for the evaluated sample.
-
-## Experiment Conclusion
-
-SHAP explainability calculations, global feature analysis, individual waterfall visualizations and additivity verification were completed successfully.

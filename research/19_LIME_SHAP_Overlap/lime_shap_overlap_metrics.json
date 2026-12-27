@@ -1,0 +1,87 @@
+{
+  "model": "Hostname-grouped Random Forest",
+  "sample_size": 500,
+  "feature_count": 18,
+  "lime_samples_per_explanation": 3000,
+  "class_explained": "Phishing (label 0)",
+  "aggregation": "Mean absolute local LIME weights across 500 records",
+  "top_k_comparison": {
+    "5": {
+      "k": 5,
+      "overlap_count": 2,
+      "overlap_percentage": 40.0,
+      "jaccard_similarity": 0.25,
+      "shared_features": [
+        "NoOfOtherSpecialCharsInURL",
+        "URLLength"
+      ],
+      "shap_only": [
+        "DegitRatioInURL",
+        "IsHTTPS",
+        "NoOfDegitsInURL"
+      ],
+      "lime_only": [
+        "HasObfuscation",
+        "IsDomainIP",
+        "NoOfSubDomain"
+      ]
+    },
+    "10": {
+      "k": 10,
+      "overlap_count": 5,
+      "overlap_percentage": 50.0,
+      "jaccard_similarity": 0.3333,
+      "shared_features": [
+        "DomainLength",
+        "NoOfDegitsInURL",
+        "NoOfOtherSpecialCharsInURL",
+        "NoOfSubDomain",
+        "URLLength"
+      ],
+      "shap_only": [
+        "DegitRatioInURL",
+        "IsHTTPS",
+        "LetterRatioInURL",
+        "NoOfLettersInURL",
+        "SpacialCharRatioInURL"
+      ],
+      "lime_only": [
+        "HasObfuscation",
+        "IsDomainIP",
+        "NoOfObfuscatedChar",
+        "NoOfQMarkInURL",
+        "ObfuscationRatio"
+      ]
+    },
+    "15": {
+      "k": 15,
+      "overlap_count": 12,
+      "overlap_percentage": 80.0,
+      "jaccard_similarity": 0.6667,
+      "shared_features": [
+        "DegitRatioInURL",
+        "DomainLength",
+        "IsDomainIP",
+        "LetterRatioInURL",
+        "NoOfAmpersandInURL",
+        "NoOfDegitsInURL",
+        "NoOfEqualsInURL",
+        "NoOfLettersInURL",
+        "NoOfOtherSpecialCharsInURL",
+        "NoOfQMarkInURL",
+        "NoOfSubDomain",
+        "URLLength"
+      ],
+      "shap_only": [
+        "IsHTTPS",
+        "SpacialCharRatioInURL",
+        "TLDLength"
+      ],
+      "lime_only": [
+        "HasObfuscation",
+        "NoOfObfuscatedChar",
+        "ObfuscationRatio"
+      ]
+    }
+  }
+}

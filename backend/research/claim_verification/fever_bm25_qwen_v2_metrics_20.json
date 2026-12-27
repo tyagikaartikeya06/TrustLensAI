@@ -1,0 +1,51 @@
+{
+    "dataset": "FEVER cached Wikipedia pilot sample",
+    "experiment": "Qwen V2 prompt-based verifier",
+    "sample_size": 20,
+    "successful_predictions": 19,
+    "failed_predictions": 1,
+    "accuracy": 0.5789473684210527,
+    "macro_f1": 0.5128205128205128,
+    "mean_latency_seconds": 16.543,
+    "confusion_matrix_labels": [
+        "SUPPORTS",
+        "REFUTES"
+    ],
+    "confusion_matrix": [
+        [
+            9,
+            1
+        ],
+        [
+            7,
+            2
+        ]
+    ],
+    "classification_report": {
+        "SUPPORTS": {
+            "precision": 0.5625,
+            "recall": 0.9,
+            "f1-score": 0.6923076923076923,
+            "support": 10.0
+        },
+        "REFUTES": {
+            "precision": 0.6666666666666666,
+            "recall": 0.2222222222222222,
+            "f1-score": 0.3333333333333333,
+            "support": 9.0
+        },
+        "accuracy": 0.5789473684210527,
+        "macro avg": {
+            "precision": 0.6145833333333333,
+            "recall": 0.5611111111111111,
+            "f1-score": 0.5128205128205128,
+            "support": 19.0
+        },
+        "weighted avg": {
+            "precision": 0.6118421052631579,
+            "recall": 0.5789473684210527,
+            "f1-score": 0.5222672064777328,
+            "support": 19.0
+        }
+    }
+}
